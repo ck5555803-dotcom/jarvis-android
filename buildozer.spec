@@ -68,9 +68,8 @@ android.minapi = 24
 
 # (int) Android SDK version to use
 android.sdk = 34
-
 # (str) Android NDK version to use
-android.ndk = 25c
+android.ndk = 27c
 
 # (int) Android NDK API to use. This is the minimum API your app will support, it should usually match android.minapi.
 android.ndk_api = 24
@@ -82,6 +81,7 @@ android.private_storage = False
 #android.entrypoint = org.kivy.android.PythonActivity
 
 # (list) List of Java .jar files to add to the libs so that pyjnius can access
+
 #android.add_jars =
 
 # (list) List of Java files to add to the android project (can be java or aar)
@@ -222,6 +222,9 @@ log_level = 2
 
 # (str) p4a bootstrap
 #p4a.bootstrap = sdl2
+
+# Pin cython version for kivy compatibility
+p4a.hookargs = cython_version=0.29.37
 
 # (str) The format of the package to build (apk or aab)
 android.release_artifact = apk

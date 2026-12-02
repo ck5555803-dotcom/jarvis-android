@@ -1,21 +1,18 @@
 # Core Framework
-kivy==2.3.0
-kivymd==1.2.0
-
-# LLM Inference
-llama-cpp-python==0.2.90
+kivy
+kivymd
 
 # Speech Recognition
 vosk==0.3.45
 
 # Security
-argon2-cffi==23.1.0
+argon2-cffi
 
 # Networking
-requests==2.31.0
+requests
 
 # Android Integration
-plyer==2.1.0
+plyer
 pyjnius==1.9.0
 
 # Utilities
