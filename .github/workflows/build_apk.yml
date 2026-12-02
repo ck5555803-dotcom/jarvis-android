@@ -42,6 +42,8 @@ jobs:
           pip install buildozer cython
 
       - name: Install Python dependencies
+        env:
+          CMAKE_ARGS: "-DGGML_NATIVE=OFF"
         run: |
           pip install -r requirements.txt
 
