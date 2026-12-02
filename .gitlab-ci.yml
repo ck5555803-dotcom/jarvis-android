@@ -1,0 +1,16 @@
+stages:
+  - build
+
+build_apk:
+  stage: build
+  image: ubuntu:20.04
+  before_script:
+    - apt-get update && apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake gettext python3.11
+    - pip install buildozer cython
+    - pip install -r requirements.txt
+  script:
+    - buildozer android debug
+  artifacts:
+    paths:
+      - bin/*.apk
+    expire_in: 1 week
