@@ -1,0 +1,17 @@
+trigger:
+- main
+
+pool:
+  vmImage: 'ubuntu-20.04'
+
+steps:
+- script: |
+    sudo apt-get update
+    sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake gettext python3.11
+    pip install buildozer cython
+    pip install -r requirements.txt
+    buildozer android debug
+  displayName: 'Build APK'
+
+- publish: $(System.DefaultWorkingDirectory)/bin/*.apk
+  artifact: jarvis-apk
