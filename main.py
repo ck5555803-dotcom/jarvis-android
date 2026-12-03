@@ -172,8 +172,8 @@ class JarvisApp(App):
             sm.current = 'chat'
             logger.info("Starting with chat screen")
             
-        # Initialize floating icon (overlay)
-        self.init_floating_icon()
+        # Initialize floating icon (overlay) - DISABLED for now to prevent GPU crash
+        # self.init_floating_icon()
         
         # Schedule guide.json verification
         Clock.schedule_once(self.verify_guides, 1)
@@ -249,8 +249,8 @@ class JarvisApp(App):
     def on_stop(self):
         """Called when app is closing"""
         logger.info("App stopping")
-        if self.floating_icon:
-            self.floating_icon.stop()
+        # if self.floating_icon:
+        #     self.floating_icon.stop()
         if self.tts_engine:
             self.tts_engine.shutdown()
         if self.aec_processor:
