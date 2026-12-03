@@ -1,6 +1,6 @@
 # Core Framework
 kivy
-kivymd
+kivymd==1.2.0
 
 # Speech Recognition
 vosk==0.3.45

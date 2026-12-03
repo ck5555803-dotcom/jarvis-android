@@ -11,7 +11,7 @@ from kivymd.uix.textfield import MDTextField
 from kivymd.uix.button import MDRaisedButton, MDIconButton
 from kivymd.uix.label import MDLabel
 from kivymd.uix.boxlayout import MDBoxLayout
-from kivymd.uix.selectioncontrol import MDSegmentedControl, MDSegmentedControlItem
+from kivymd.uix.segmentedcontrol import MDSegmentedControl, MDSegmentedControlItem
 import logging
 
 logger = logging.getLogger(__name__)
