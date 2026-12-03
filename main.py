@@ -189,14 +189,19 @@ class JarvisApp(App):
                 logger.debug(f"Loaded KV file: {kv_file}")
     
     def init_floating_icon(self):
-        """Initialize the floating Siri-like icon"""
+        """Initialize the floating Siri-like icon (delayed to avoid GPU crash)"""
         if platform == 'android':
-            try:
-                self.floating_icon = FloatingIcon(app=self)
-                self.floating_icon.start()
-                logger.info("Floating icon started")
-            except Exception as e:
-                logger.error(f"Failed to start floating icon: {e}")
+            # Delay to let SDL/OpenGL context fully initialize
+            Clock.schedule_once(self._start_floating_icon, 3)
+
+    def _start_floating_icon(self, dt):
+        """Actually start the floating icon after delay"""
+        try:
+            self.floating_icon = FloatingIcon(app=self)
+            self.floating_icon.start()
+            logger.info("Floating icon started")
+        except Exception as e:
+            logger.error(f"Failed to start floating icon: {e}")
     
     def verify_guides(self, dt):
         """Verify guides.json integrity"""
