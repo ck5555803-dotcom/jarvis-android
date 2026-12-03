@@ -36,7 +36,7 @@ version = 1.0.0
 
 # (list) Application requirements
 # comma separated e.g. requirements = sqlite3,kivy
-requirements = python3,kivy,kivymd,vosk,argon2,requests,plyer,pyjnius
+requirements = python3,kivy,kivymd,vosk,argon2-cffi,requests,plyer,pyjnius
 
 # (str) Custom source folders for requirements
 # Sets custom source for any requirements with recipes
@@ -91,13 +91,13 @@ android.private_storage = False
 #android.add_aars =
 
 # (list) Gradle dependencies to add
-android.gradle_dependencies =
+#android.gradle_dependencies =
 
 # (list) add java compile options
 # e.g. android.add_compile_options = "sourceCompatibility = 1.8", "targetCompatibility = 1.8"
 
 # (list) Gradle repositories to add
-android.gradle_repositories =
+#android.gradle_repositories =
 
 # (str) python-for-android branch to use, if not master
 #p4a.branch = master

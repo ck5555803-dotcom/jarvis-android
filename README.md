@@ -4,9 +4,9 @@ Android-only AI Assistant with offline LLM, survival guides, and voice interacti
 
 ## Build
 
-This project uses Buildozer + GitLab CI to build the Android APK.
+Push to `main` or run **Build Jarvis APK** from GitHub Actions to build the Android APK.
 
-See `.gitlab-ci.yml` for CI configuration.
+Download the `jarvis-apk` artifact from the completed workflow run.
 
 ## Requirements
 

@@ -100,9 +100,9 @@ class JarvisApp(App):
         # Initialize LLM engine
         self.llm_engine = LlamaCppEngine(
             model_path=str(self.master_folder.model_path) if self.master_folder.model_path else None,
-            n_ctx=4096,
+            n_ctx=2048,
             n_threads=4,
-            n_batch=512
+            n_batch=128
         )
         if self.master_folder.model_path and self.master_folder.model_path.exists():
             self.llm_engine.load()
