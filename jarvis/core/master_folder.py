@@ -8,6 +8,7 @@ import os
 import shutil
 import json
 import logging
+import tempfile
 from pathlib import Path
 from typing import Optional
 
@@ -34,7 +35,7 @@ class MasterFolderManager:
         
         for ext_path in external_paths:
             candidate = Path(ext_path) / 'Jarvis_Master'
-            if candidate.exists() or self._create_master_structure(candidate):
+            if self._create_master_structure(candidate):
                 self.master_path = candidate
                 break
         
@@ -90,8 +91,13 @@ class MasterFolderManager:
             ]
             for d in dirs:
                 d.mkdir(parents=True, exist_ok=True)
+            with tempfile.NamedTemporaryFile(
+                prefix='.jarvis-write-test-',
+                dir=str(path),
+            ):
+                pass
             return True
-        except Exception as e:
+        except OSError as e:
             logger.error(f"Failed to create master structure at {path}: {e}")
             return False
     
