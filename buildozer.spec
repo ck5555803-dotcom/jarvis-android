@@ -125,6 +125,8 @@ android.debug = True
 
 # (str) Python for android branch
 #p4a.branch =
+# (str) Directory containing local python-for-android recipes
+p4a.local_recipes = recipes
 
 # (int) p4a local cache directory
 #p4a.local_cache_dir =

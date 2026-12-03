@@ -39,7 +39,7 @@ jobs:
 
       - name: Install Buildozer
         run: |
-          pip install buildozer cython pycparser
+          pip install buildozer cython
 
       - name: Accept Android SDK licenses
         run: |
@@ -55,7 +55,6 @@ jobs:
       - name: Build APK
         env:
           GRADLE_OPTS: -Xmx2g -XX:MaxMetaspaceSize=512m -Dorg.gradle.workers.max=2 -Dorg.gradle.parallel=false
-          PYTHONPATH: ${{ github.workspace }}/.buildozer/android/platform/build-arm64-v8a/build/python-installs/jarvisai/arm64-v8a
         run: |
           buildozer android debug
 
