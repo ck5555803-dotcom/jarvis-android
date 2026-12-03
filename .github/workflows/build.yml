@@ -39,7 +39,7 @@ jobs:
 
       - name: Install Buildozer
         run: |
-          pip install buildozer cython
+          pip install buildozer cython pycparser
 
       - name: Accept Android SDK licenses
         run: |
