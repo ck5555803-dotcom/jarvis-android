@@ -146,7 +146,7 @@ Agar koi function / feature theek se apply hone me baar-baar problem aaye, to us
 3. Aage Badho: Us function ko chhod ke baaki saare functions jo ho sakte hai, unko pehle pura karo. APK ko banne do, taaki mera latest kaam chalta rahe.
 
 4. Ant Me Wapas Aao: Jab saare ho sakne wale functions ho jayein, tab us "pending_features.json" file ko fir se kholo. Usme jo pending features likhe hai, unpe ek-ek karke dobara kaam karna shuru karo, ab aaram se, bina jaldi ke.
-
+5. hamesha pura error log pdho best understanding k liye.
     PART 7 - AI HELPLINE - MULTIPLE FREE AI AGENTS SE HELP LO:
 Agar Jarvis ko koi problem solve karne me problem ho rahi hai, to wo akela atke nahi.
 1. 3-Fail Trigger: Agar Jarvis kisi problem ko 3 baar try karne ke baad bhi solve nahi kar paya, to wo apne aap Online AI Helpline pe jaye.
