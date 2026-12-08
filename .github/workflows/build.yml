@@ -1,4 +1,4 @@
-﻿name: Build Jarvis APK
+name: Build Jarvis APK
 on:
   push:
     branches: [main, master]
@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.9"
       - name: Install buildozer
         run: |
           sudo apt-get update
