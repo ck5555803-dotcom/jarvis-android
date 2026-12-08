@@ -8,8 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Build APK via Docker
-        run: docker run --rm -v "$PWD":/home/user/hostcwd kivy/buildozer android debug
+      - name: Build APK via Docker (older buildozer)
+        run: docker run --rm -v "$PWD":/home/user/hostcwd kivy/buildozer bash -c "pip install --quiet buildozer==1.4.0 && buildozer android debug"
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
