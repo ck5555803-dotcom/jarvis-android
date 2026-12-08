@@ -2,7 +2,7 @@
 title = Jarvis
 package.name = jarvis
 package.domain = org.jarvis
-source.dir = .
+source.dir = jarvis_python
 source.include_exts = py,png,jpg,kv,atlas,json,txt
 version = 0.1
 requirements = python3,kivy
