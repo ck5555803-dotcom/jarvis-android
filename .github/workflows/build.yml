@@ -8,24 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.10"
-      - name: Install buildozer
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip
-          pip install buildozer==1.2.0 cython
-      - name: Bootstrap SDK (may fail on license)
-        run: yes | buildozer android debug || true
-      - name: Accept licenses
-        run: |
-          for sdk in "$HOME/.buildozer/android/platform/android-sdk" /usr/lib/android-sdk; do
-            if [ -f "$sdk/cmdline-tools/latest/bin/sdkmanager" ]; then yes | "$sdk/cmdline-tools/latest/bin/sdkmanager" --licenses || true; fi
-            if [ -f "$sdk/tools/bin/sdkmanager" ]; then yes | "$sdk/tools/bin/sdkmanager" --licenses || true; fi
-          done
-      - name: Build APK
-        run: yes | buildozer -v android debug
+      - name: Build APK via Docker
+        run: docker run --rm -v "$PWD":/home/user/hostcwd kivy/buildozer android debug
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
