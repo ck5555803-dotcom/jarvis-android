@@ -15,7 +15,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip
-          pip install buildozer cython
+          pip install buildozer==1.2.0 cython
       - name: Bootstrap SDK (may fail on license)
         run: yes | buildozer android debug || true
       - name: Accept licenses
