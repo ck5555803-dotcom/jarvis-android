@@ -10,12 +10,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.9"
+          python-version: "3.11"
       - name: Install buildozer
         run: |
           sudo apt-get update
           sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip
-          pip install buildozer==1.2.0 cython
+          pip install buildozer cython
       - name: Bootstrap SDK (may fail on license)
         run: buildozer android debug || true
       - name: Accept licenses
