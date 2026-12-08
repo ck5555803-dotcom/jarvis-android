@@ -17,7 +17,7 @@ jobs:
           sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip
           pip install buildozer cython
       - name: Bootstrap SDK (may fail on license)
-        run: buildozer android debug || true
+        run: yes | buildozer android debug || true
       - name: Accept licenses
         run: |
           for sdk in "$HOME/.buildozer/android/platform/android-sdk" /usr/lib/android-sdk; do
@@ -25,7 +25,7 @@ jobs:
             if [ -f "$sdk/tools/bin/sdkmanager" ]; then yes | "$sdk/tools/bin/sdkmanager" --licenses || true; fi
           done
       - name: Build APK
-        run: buildozer -v android debug
+        run: yes | buildozer -v android debug
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
