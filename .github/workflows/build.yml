@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build APK via Docker
         run: |
-          docker run --rm -v "$PWD":/home/user/hostcwd --entrypoint /bin/bash kivy/buildozer -c "cd /home/user/hostcwd && (yes | buildozer android debug || true) && yes | /root/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager --sdk_root=/root/.buildozer/android/platform/android-sdk --licenses && yes | /root/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager --sdk_root=/root/.buildozer/android/platform/android-sdk 'build-tools;38.0.0-rc1' && ln -sfn /root/.buildozer/android/platform/android-sdk/build-tools/38.0.0-rc1 /root/.buildozer/android/platform/android-sdk/build-tools/38.0.0rc1 && yes | buildozer android debug"
+          docker run --rm -v "$PWD":/home/user/hostcwd --entrypoint /bin/bash kivy/buildozer -c "cd /home/user/hostcwd && yes | buildozer android debug"
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:

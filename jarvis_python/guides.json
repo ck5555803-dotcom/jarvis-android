@@ -1,0 +1,140 @@
+{
+  "guard_file": {
+    "name": "guides.json",
+    "description": "In-built knowledge base for Jarvis",
+    "protection": {
+      "code_word_required": true,
+      "code_word_set_once": true,
+      "default_code_word": "jarvis123"
+    },
+    "access": {
+      "location": "App > Settings > Guides",
+      "unlock_method": "Enter code word",
+      "restrictions": "No edits without code word"
+    }
+  },
+  "knowledge_base": {
+    "survival_guides": {
+      "emergency": {
+        "title": "Emergency Survival Guide",
+        "sections": [
+          {
+            "section": "Natural Disasters",
+            "content": [
+              "Earthquake: Drop, Cover, and Hold On. Stay under sturdy furniture.",
+              "Flood: Move to higher ground immediately. Do not walk through moving water.",
+              "Cyclone: Stay indoors, away from windows. Board up windows if possible."
+            ]
+          },
+          {
+            "section": "Fire Safety",
+            "content": [
+              "If clothes catch fire: Stop, Drop, Roll.",
+              "Fire Escape Plan: Know 2 escape routes from every room.",
+              "Fire Extinguisher: PASS method - Pull, Aim, Squeeze, Sweep."
+            ]
+          },
+          {
+            "section": "Medical Emergency",
+            "content": [
+              "Call emergency services: 112 (India), 911 (USA)",
+              "CPR: Push hard and fast in center of chest, 100-120 beats per minute.",
+              "Bleeding: Apply direct pressure with clean cloth. Elevate injured area."
+            ]
+          }
+        ]
+      },
+      "shelter": {
+        "title": "Shelter and Tent Guide",
+        "content": [
+          "Emergency Shelter: Use waterproof materials, create multiple layers.",
+          "Tent Setup: Stake corners securely, use guy lines for stability.",
+          "Warmth: Insulate from ground, use reflective materials.",
+          "Hydration: Collect rainwater, melt snow if needed."
+        ]
+      },
+      "navigation": {
+        "title": "Navigation Without GPS",
+        "content": [
+          "Stars: Use Big Dipper to find North. Southern Cross for South.",
+          "Compass: Magnetic needle points to magnetic North.",
+          "Landmarks: Remember visible features, use them as reference.",
+          "Sun: East at sunrise, West at sunset."
+        ]
+      },
+      "radiation": {
+        "title": "Radiation Safety",
+        "content": [
+          "Shelter: Stay inside, use thick barriers (concrete, earth).",
+          "Distance: Increase distance from radiation source.",
+          "Shielding: Use water, concrete, or lead to block radiation.",
+          "Time: Minimize exposure time."
+        ]
+      }
+    ],
+    "doomsday": {
+      "title": "Doomsday Preparedness",
+      "content": [
+        "Water: Store 4 liters per person per day for 3 days minimum.",
+        "Food: Non-perishable items, canned goods, energy bars.",
+        "Medical: First aid kit, medications, hygiene supplies.",
+        "Power: Solar chargers, batteries, hand crank generators.",
+        "Documents: Digital copies stored securely, printed copies in waterproof container."
+      ]
+    },
+    "phone_safety": {
+      "title": "Device Safety Advisor",
+      "content": [
+        "Electric Shock: Do not touch devices with wet hands. Use insulated tools.",
+        "Overheating: If device gets too hot, turn it off and let it cool.",
+        "Water Damage: Turn off immediately, remove battery if possible.",
+        "Charging: Use original charger only. Avoid charging in bed."
+      ]
+    }
+  },
+  "emergency_contacts": {
+    "national": {
+      "india": {
+        "emergency": "112",
+        "police": "100",
+        "fire": "101",
+        "ambulance": "102",
+        "disaster": "108"
+      }
+    },
+    "global": {
+      "usa": "911",
+      "uk": "999",
+      "canada": "911",
+      "australia": "000"
+    }
+  },
+  "offline_resources": {
+    "websites": [
+      "https://www.ndma.gov.in",
+      "https://www.redcross.org",
+      "https://www.who.int",
+      "https://sarkari.gov.in"
+    ],
+    "offline_maps": {
+      "description": "Download maps for offline use in Settings"
+    }
+  },
+  "legal_guidelines": {
+    "emergency_response": "Prioritize saving lives, legal consequences are secondary",
+    "property_damage": "Only damage necessary to save lives",
+    "use_of_force": "Minimum force required, de-escalation preferred",
+    "medical_treatment": "Providing emergency care is protected by Good Samaritan laws"
+  },
+  "aapad_dharma": {
+    "title": "Aapad Dharma (Duty in Emergency)",
+    "priority": "Saving lives is highest duty",
+    "rules": [
+      "Priority 1: Save human life (friends, family, strangers)",
+      "Priority 2: Minimize suffering and damage",
+      "Priority 3: Protect property and resources",
+      "Priority 4: Follow legal guidelines"
+    ],
+    "example": "If someone's life is in danger and you need to break into a building, do it. Legal consequences can be addressed later."
+  }
+}
