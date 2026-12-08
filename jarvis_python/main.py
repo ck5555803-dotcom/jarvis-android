@@ -20,16 +20,30 @@ class ChatWindow(BoxLayout):
         self.voice = VoiceService()
         self.brain = Brain(guide_path=os.path.join(os.path.dirname(__file__), "..", "guides.json"))
         self.memory = Memory(os.path.join(os.path.dirname(__file__), "data", "memory.json"))
-        self.history = Label(text="Jarvis ready.", size_hint_y=0.8)
+
+        title = Label(text="Jarvis", size_hint_y=0.1, font_size=24, bold=True)
+        self.add_widget(title)
+
+        self.history = Label(text="Jarvis ready.", size_hint_y=0.6)
         self.add_widget(self.history)
+
         self.input = TextInput(hint_text="Type message...", size_hint_y=0.1)
         self.add_widget(self.input)
-        btn = Button(text="Send", size_hint_y=0.1)
+
+        row = BoxLayout(size_hint_y=0.1)
+        btn = Button(text="Send")
         btn.bind(on_press=self.on_send)
-        self.add_widget(btn)
-        self.voice_btn = Button(text="Voice Mode", size_hint_y=0.1)
-        self.voice_btn.bind(on_press=self.on_voice)
-        self.add_widget(self.voice_btn)
+        row.add_widget(btn)
+        vbtn = Button(text="Voice")
+        vbtn.bind(on_press=self.on_voice)
+        row.add_widget(vbtn)
+        self.add_widget(row)
+
+        nav = BoxLayout(size_hint_y=0.1)
+        for t in ["Doctor", "Kajal", "Data Limit"]:
+            b = Button(text=t)
+            nav.add_widget(b)
+        self.add_widget(nav)
 
     def on_send(self, *_):
         msg = self.input.text.strip()
