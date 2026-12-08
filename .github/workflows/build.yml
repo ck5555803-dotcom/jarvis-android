@@ -1,4 +1,4 @@
-name: Build Jarvis APK
+﻿name: Build Jarvis APK
 on:
   push:
     branches: [main, master]
@@ -6,6 +6,8 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      ANDROID_SDK_ROOT: /usr/lib/android-sdk
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -16,7 +18,10 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip
           pip install buildozer==1.4.0 cython
-      - name: Build APK
+      - name: Accept Android SDK licenses
+        run: yes | "$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" --licenses
+      - name: Accept SDK licenses
+        run: yes | sdkmanager --licenses || true
         working-directory: .
         run: buildozer -v android debug
       - name: Upload APK
