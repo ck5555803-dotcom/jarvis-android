@@ -10,6 +10,7 @@ orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET,RECORD_AUDIO,ACCESS_FINE_LOCATION,FOREGROUND_SERVICE,REQUEST_INSTALL_PACKAGES
 android.api = 30
+android.build_tools = 30.0.3
 android.minapi = 21
 android.ndk = 25b
 android.archs = arm64-v8a
