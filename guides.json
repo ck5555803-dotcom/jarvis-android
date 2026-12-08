@@ -1,0 +1,745 @@
+{
+  "seal": {
+    "sha256": "a738fb8bc4e419e1a5985708470197fa9e8d13a3d13c526704a7fa5c7e9f7268",
+    "salt": "a98b10248dde18ccaf5b85a6956b64b4",
+    "hmac": "57bbf7df5d1dca7f332dffad595e3152aa19ff0c1c66f4b134dc75c3dfd4a25e",
+    "sealed_on": "2026-11-28 20:37"
+  },
+  "guides": [
+    {
+      "title": "Paani",
+      "verified": true,
+      "options": [
+        "paani nhi mil rha to pahle kya kro - ghabrao mat, paani bacha ke rakho, hoda thoda karke piyo, ganda paani mat piyo.",
+        "Ganda paani pehchano - Paani ka rang badla ho, badbu aa rahi ho, keechad / keede dikh rahe ho, to mat piyo. Baadh wala paani, nali wala paani, chemical wala paani kabhi seedha mat piyo. Aisa paani peene se ulti, dast, bukhar ho sakta hai.",
+        "Paani saaf karne ke 3 tareeke - 1) Saaf kapde se 2-3 baar chhano. 2) Ubalo - 1 minute tak kholao, thanda hone do. 3) Dhoop wala tareeka - saaf transparent bottle me bhar kar 6 ghante dhoop me rakho. Ubala hua paani sabse safe hai. Chemical / dawai se saaf karna ho to verified helpline se pooch kar hi karo.",
+        "Paani na mile to kahan dhundna - Barish ka paani saaf bartan me jama karo. Ped ke patto par jama paani, subah ki os, nariyal paani kaam aa sakta hai. Zameen ka paani, talab / nadi ka paani seedha mat piyo, pehle chhano + ubalo. Mutra, samundar ka paani kabhi mat piyo.",
+        "Dehydration ke lakshan - Munh sukhna, chakkar aana, peshab kam / peela hona, thakan, bachcho me rona par aansu na aana. Aisa lage to thoda-thoda karke saaf paani pilao. ORS / namak-cheeni wala paani ho to thoda-thoda pilao. Ek saath bahut paani mat pilao.",
+        "CPR - Jis ki saans na chal rahi ho ya sirf hichki jaisi aa rahi ho, use turant CPR do (training na ho to sirf chhati dabana kaafi hai). Pehle kisi ko 112 / madad bulane bhejo; phone ho to speaker par rakh ke call karo aur CPR shuru rakho. Victim ko peeth ke bal sakht zameen par letayo, chhati ke beech me dono haath jod kar rakho, haath seedhe rakh kar chhati 5-6 cm (lagbhag 2 inch) neeche dabao, 100-120 baar per minute ki speed se, bina ruke. Har dabav ke baad chhati ko poora upar aane do. Training ho aur mouth-to-mouth me sahaj ho to 30 dabav ke baad 2 saans do, warna dabate raho. Hosh aane, madad aane ya AED milne tak ruko mat; thak jao to kisi aur ko baari do.",
+        "Madad milne tak victim ko chhaya / thandi jagah par rakho, garam kapdo se dhak kar rakho agar thand lag rahi ho. Behosh ho to paani / khana mat pilao. Ulti aaye to karwat par kar do. Jitni jaldi ho sake nazdiki verified helpline / doctor se check karwao. Ye first aid madad aane tak ke liye hai, doctor ki jagah nahi hai."
+      ],
+      "sources": [
+        "NDRF / NDMA",
+        "WHO Drinking Water Safety",
+        "Red Cross First Aid",
+        "American Heart Association - Hands-Only CPR",
+        "European Resuscitation Council - BLS 2021 guidelines"
+      ],
+      "audit": "2026-11-28: CPR/burn/rabies/poison lines re-checked against sources listed"
+    },
+    {
+      "title": "Bhukamp",
+      "verified": true,
+      "options": [
+        "Bhukamp aate hi Drop - Cover - Hold karo. Zameen par baitho, mazboot table / bed ke neeche chhup jao, usko pakad ke rakho. Khidki, almari, girne wali cheez se door raho.",
+        "Bahar ho to khuli jagah par jao, building, ped, bijli ke khambe se door raho. Andar ho to bhagte hue bahar mat niklo, lift mat use karo, seedhi se jao jab hilna band ho.",
+        "Malbe me fas gaye to chillao mat, munh par kapda rakho, pipe / deewar bajakar signal do. Torch / mobile light se signal do, dhool se bachne ke liye saans halki lo.",
+        "Chot lagi ho / khoon beh raha ho to saaf kapde se zor se dabakar khoon roko. Haddi tooti lage to us hisse ko hilao mat, kapde / lakdi se sahara dekar bandh do. Kaanch / keel lagi ho to khud se mat nikalo.",
+        "Pehle victim ko malbe / girti cheezon se door safe jagah le jao. CPR - Jis ki saans na chal rahi ho ya sirf hichki jaisi aa rahi ho, use turant CPR do (training na ho to sirf chhati dabana kaafi hai). Pehle kisi ko 112 / madad bulane bhejo; phone ho to speaker par rakh ke call karo aur CPR shuru rakho. Victim ko peeth ke bal sakht zameen par letayo, chhati ke beech me dono haath jod kar rakho, haath seedhe rakh kar chhati 5-6 cm (lagbhag 2 inch) neeche dabao, 100-120 baar per minute ki speed se, bina ruke. Har dabav ke baad chhati ko poora upar aane do. Training ho aur mouth-to-mouth me sahaj ho to 30 dabav ke baad 2 saans do, warna dabate raho. Hosh aane, madad aane ya AED milne tak ruko mat; thak jao to kisi aur ko baari do.",
+        "Madad milne tak victim ko thand / garmi se bachao, kambal odhao. Behosh ho to paani / khana mat pilao. Ulti aaye to karwat par kar do. Jitni jaldi ho sake nazdiki verified helpline / doctor se check karwao. Ye first aid madad aane tak ke liye hai, doctor ki jagah nahi hai."
+      ],
+      "sources": [
+        "NDRF / NDMA - Earthquake Do's and Don'ts",
+        "Red Cross First Aid",
+        "American Heart Association - Hands-Only CPR",
+        "European Resuscitation Council - BLS 2021 guidelines"
+      ],
+      "audit": "2026-11-28: CPR/burn/rabies/poison lines re-checked against sources listed"
+    },
+    {
+      "title": "Baadh",
+      "verified": true,
+      "options": [
+        "Baadh ka paani badh raha ho to turant unchi jagah par jao - chhat, uncha makan, pahadi. Paani me chal kar ya gaadi lekar nikalne ki koshish mat karo. Bachcho, buzurg ko pehle upar pahuchao.",
+        "Ganda baadh wala paani mat piyo, usme nahao mat. Bijli ke taar, khambe, doobe hue switch se door raho. Saap / keede se bacho, pair me chappal / joota rakho.",
+        "Koi doob raha ho to khud paani me kood kar mat jao. Rassi, lathi, kapda, botal / dabba fek kar pakadne do. Kinare se pakad kar kheecho. Khud tairna aata ho tab bhi pehle rassi wala tareeka try karo.",
+        "Paani pee liya / saans ruk rahi ho to victim ko peet ke bal letayo, munh se paani / keechad saaf karo. Saans chal rahi hai to karwat par kar do. Thand lag rahi ho to geele kapde badal kar sookhe kapde pehnao, kambal odhao.",
+        "Doobne ke case me saans dena zyada zaroori hota hai - training ho to 2 saans zaroor do. CPR - Jis ki saans na chal rahi ho ya sirf hichki jaisi aa rahi ho, use turant CPR do (training na ho to sirf chhati dabana kaafi hai). Pehle kisi ko 112 / madad bulane bhejo; phone ho to speaker par rakh ke call karo aur CPR shuru rakho. Victim ko peeth ke bal sakht zameen par letayo, chhati ke beech me dono haath jod kar rakho, haath seedhe rakh kar chhati 5-6 cm (lagbhag 2 inch) neeche dabao, 100-120 baar per minute ki speed se, bina ruke. Har dabav ke baad chhati ko poora upar aane do. Training ho aur mouth-to-mouth me sahaj ho to 30 dabav ke baad 2 saans do, warna dabate raho. Hosh aane, madad aane ya AED milne tak ruko mat; thak jao to kisi aur ko baari do.",
+        "Madad milne tak victim ko garam rakho, behosh ho to paani / khana mat pilao. Ulti aaye to karwat par kar do. Chot / jalna ho to saaf kapde se dhako. Jitni jaldi ho sake nazdiki verified helpline / doctor se check karwao. Ye first aid madad aane tak ke liye hai, doctor ki jagah nahi hai."
+      ],
+      "sources": [
+        "NDRF / NDMA - Flood Do's and Don'ts",
+        "Red Cross First Aid",
+        "American Heart Association - Hands-Only CPR",
+        "European Resuscitation Council - BLS 2021 guidelines"
+      ],
+      "audit": "2026-11-28: CPR/burn/rabies/poison lines re-checked against sources listed"
+    },
+    {
+      "title": "Aag",
+      "verified": true,
+      "options": [
+        "Aag me fas gaye to pahle kya kro - ghabro mat, neeche jhuk k chalo, muh ko geele kapde se dhako, lift mat lo, bahar ki taraf jao.",
+        "Aag lagi to shuru me - Alarm bajao aur Fire Brigade ko inform karo. Ghabrao mat, shant raho. Chhoti aag ho to paani / mitti / kambal se bujhao, badi ho to bahar niklo.",
+        "Aag lagi ho to dhuaan se bacho - neeche jhuk kar chalo, naak-munh par geela kapda rakho. Lift mat use karo, seedhi se niklo. Darwaza garam ho to mat kholo, dusra rasta dhundo.",
+        "Kapde me aag lagi ho to - Stop, Drop, Roll karo - bhago mat, zameen par let kar lot-pot karo. Dusre par aag lagi ho to kambal / chadar se dhak kar bujhao.",
+        "Jala hai to - Jale hisse par saaf, thanda behta paani kam se kam 20 minute daalo. Barf / barf wala paani, makhan, toothpaste, haldi, tel kuch mat lagao. Behta paani na ho to saaf thanda geela kapda / thanda paani. Jala hissa sujne se pehle anguthi, ghadi, kada utaar do. Chipke hue kapde mat khicho. Thanda karne ke baad saaf plastic wrap ya saaf sookha kapda dheele se dhako. Poore sharir par thanda paani mat daalo (thand lag sakti hai). Bada, gehra, chehre / haath / jodon par jala ho, ya bachha / budha jala ho, to doctor ko zaroor dikhao.",
+        "Pehle victim ko dhuaan se door khuli hawa wali safe jagah le jao. CPR - Jis ki saans na chal rahi ho ya sirf hichki jaisi aa rahi ho, use turant CPR do (training na ho to sirf chhati dabana kaafi hai). Pehle kisi ko 112 / madad bulane bhejo; phone ho to speaker par rakh ke call karo aur CPR shuru rakho. Victim ko peeth ke bal sakht zameen par letayo, chhati ke beech me dono haath jod kar rakho, haath seedhe rakh kar chhati 5-6 cm (lagbhag 2 inch) neeche dabao, 100-120 baar per minute ki speed se, bina ruke. Har dabav ke baad chhati ko poora upar aane do. Training ho aur mouth-to-mouth me sahaj ho to 30 dabav ke baad 2 saans do, warna dabate raho. Hosh aane, madad aane ya AED milne tak ruko mat; thak jao to kisi aur ko baari do.",
+        "Madad milne tak victim ko thand se bachao, kambal odhao. Behosh ho to paani / khana mat pilao. Ulti aaye to karwat par kar do. Jitni jaldi ho sake nazdiki verified helpline / doctor se check karwao. Ye first aid madad aane tak ke liye hai, doctor ki jagah nahi hai."
+      ],
+      "sources": [
+        "NDRF / NDMA - Fire Do's and Don'ts",
+        "Red Cross First Aid",
+        "American Heart Association - Hands-Only CPR",
+        "European Resuscitation Council - BLS 2021 guidelines",
+        "British Red Cross - First aid for burns",
+        "NHS - Burns and scalds treatment"
+      ],
+      "audit": "2026-11-28: CPR/burn/rabies/poison lines re-checked against sources listed"
+    },
+    {
+      "title": "Bijli",
+      "verified": true,
+      "options": [
+        "Garaj sunte hi ya bijli chamakte hi turant pakke makaan ke andar jao. Khuli jagah, khet, maidan, ped ke neeche mat raho. Bahar ho to turant andar jane ka rasta dhundo. Cycle, bike, khet ka kaam chhod do, pehle andar jao.",
+        "Andar ho to khidki-darwaza band karo. Bijli ke saman, taar, switch, nalkha, aur charging wale mobile se door raho. Nahane se bacho jab tak bijli girna band na ho. TV, fridge ka plug nikalna ho to geele haath se mat chhuo.",
+        "Bahar fas gaye to akela ped, bijli ka khamba, taar, aur pani se door raho. Neeche ukdu baitho, dono pair sata kar, kaan band karke. Group me chipak kar mat khade raho, thoda-thoda fail jao. Zameen par poora letna mat.",
+        "Kisi ko bijli lagi ho to pehle khud ko bachao - khud bijli wali jagah par mat jao. Usko chhune se daro mat, uske sharir me current nahi rehta. Usko safe, sookhi jagah par le jao. Hosh me hai ya nahi, saans chal rahi hai ya nahi, ye check karo. Madad ke liye chillao, aas-paas walo ko bulao.",
+        "Pehle bijli ka source band karo; current band hone tak victim ko mat chhuo. CPR - Jis ki saans na chal rahi ho ya sirf hichki jaisi aa rahi ho, use turant CPR do (training na ho to sirf chhati dabana kaafi hai). Pehle kisi ko 112 / madad bulane bhejo; phone ho to speaker par rakh ke call karo aur CPR shuru rakho. Victim ko peeth ke bal sakht zameen par letayo, chhati ke beech me dono haath jod kar rakho, haath seedhe rakh kar chhati 5-6 cm (lagbhag 2 inch) neeche dabao, 100-120 baar per minute ki speed se, bina ruke. Har dabav ke baad chhati ko poora upar aane do. Training ho aur mouth-to-mouth me sahaj ho to 30 dabav ke baad 2 saans do, warna dabate raho. Hosh aane, madad aane ya AED milne tak ruko mat; thak jao to kisi aur ko baari do.",
+        "Jala hai to - Jale hisse par saaf, thanda behta paani kam se kam 20 minute daalo. Barf / barf wala paani, makhan, toothpaste, haldi, tel kuch mat lagao. Behta paani na ho to saaf thanda geela kapda / thanda paani. Jala hissa sujne se pehle anguthi, ghadi, kada utaar do. Chipke hue kapde mat khicho. Thanda karne ke baad saaf plastic wrap ya saaf sookha kapda dheele se dhako. Poore sharir par thanda paani mat daalo (thand lag sakti hai). Bada, gehra, chehre / haath / jodon par jala ho, ya bachha / budha jala ho, to doctor ko zaroor dikhao. Bijli se jala hamesha doctor ko dikhao, chahe halka dikhe - andar nuksan ho sakta hai.",
+        "Madad milne tak victim ko thand se bachao - kambal / chadar odhao. Behosh ho to paani / khana mat pilao. Ulti aaye to karwat par kar do taaki saans na ruke. Jitni jaldi ho sake nazdiki verified helpline / doctor se check karwao. Ye first aid madad aane tak ke liye hai, doctor ki jagah nahi hai."
+      ],
+      "sources": [
+        "NDRF / NDMA - Lightning Do's and Don'ts",
+        "Red Cross First Aid",
+        "American Heart Association - Hands-Only CPR",
+        "European Resuscitation Council - BLS 2021 guidelines",
+        "British Red Cross - First aid for burns",
+        "NHS - Burns and scalds treatment"
+      ],
+      "audit": "2026-11-28: CPR/burn/rabies/poison lines re-checked against sources listed"
+    },
+    {
+      "title": "Toofan",
+      "verified": true,
+      "options": [
+        "Toofan me fas gaye to pahle ghar k ander jao, khidki / darvaza band karo, uchi / mazboot hagah me baitho.",
+        "Pehle se tayyari - Toofan ka alert sunte hi saaf paani, sookha khana, dawai, torch, battery, mobile charge, zaroori kagaz plastic me band karke rakho. Ghar ki khidki-darwaze, tin shed ko rassi / taar se bandh do. Ghar ke paas jo kamzor / sookhi daali toofan me toot kar chhat / taar / aadmi par gir sakti hai, usko toofan se pehle safe tareeke se hatwao - khud ped par chadh kar mat kaato, akele mat kaato, toofan ke beech me mat kaato. Nagar nigam / jaankar aadmi se karwao.",
+        "Toofan aane se pehle - IMD / NDRF ka alert radio / TV / mobile par sunte raho. Neeche wali jagah par ho to unchi jagah / shelter par jao. Bijli, gas band karo. Bachcho, buzurg ko pehle safe jagah par pahuchao. Ghar chhodna pade to darwaza band karke jao.",
+        "Andar ho to - Pakke makaan ke andar raho, khidki-darwaze se door raho. Bijli ke saman, taar, switch se door raho. Chhat / tin ke neeche mat baitho. Toofan ke beech me bahar mat niklo, shant hone ka wait karo.",
+        "Bahar fas gaye to - Ped, bijli ke khambe, hoarding, tin shed se door raho. Neeche ukdu baitho, kaan band karke. Paani bhara ho to usme mat chalo, usme current / gaddha ho sakta hai. Group me chipak kar mat khade raho.",
+        "Toofan ke baad - Toote taar, gire khambe, doobe rasta se door raho. Ghar me ghusne se pehle deewar / chhat check karo, gas ki badbu aaye to andar mat jao. Ganda paani mat piyo, pehle chhano + ubalo. Saap / keede se bacho.",
+        "Pehle victim ko safe, sookhi jagah le jao. CPR - Jis ki saans na chal rahi ho ya sirf hichki jaisi aa rahi ho, use turant CPR do (training na ho to sirf chhati dabana kaafi hai). Pehle kisi ko 112 / madad bulane bhejo; phone ho to speaker par rakh ke call karo aur CPR shuru rakho. Victim ko peeth ke bal sakht zameen par letayo, chhati ke beech me dono haath jod kar rakho, haath seedhe rakh kar chhati 5-6 cm (lagbhag 2 inch) neeche dabao, 100-120 baar per minute ki speed se, bina ruke. Har dabav ke baad chhati ko poora upar aane do. Training ho aur mouth-to-mouth me sahaj ho to 30 dabav ke baad 2 saans do, warna dabate raho. Hosh aane, madad aane ya AED milne tak ruko mat; thak jao to kisi aur ko baari do.",
+        "Madad milne tak victim ko thand / baarish se bachao, kambal odhao. Behosh ho to paani / khana mat pilao. Ulti aaye to karwat par kar do. Jitni jaldi ho sake nazdiki verified helpline / doctor se check karwao. Ye first aid madad aane tak ke liye hai, doctor ki jagah nahi hai."
+      ],
+      "sources": [
+        "NDRF / NDMA",
+        "IMD Cyclone Do's and Don'ts",
+        "Red Cross First Aid",
+        "American Heart Association - Hands-Only CPR",
+        "European Resuscitation Council - BLS 2021 guidelines"
+      ],
+      "audit": "2026-11-28: CPR/burn/rabies/poison lines re-checked against sources listed"
+    },
+    {
+      "title": "Bhook",
+      "source": "Verified Source - NDRF / NDMA + WHO + Red Cross First Aid + Military Survival Manuals (Verified Latest Books)",
+      "verified": true,
+      "options": [
+        "Bhook me fas gaye to pahle ghabrao mat, jo khana hai usko bacha ke rekho, thoda - thoda karke khao.",
+        "Bhook lagi hai, khana nahi hai to - Pehle paani piyo, thoda aaram karo, ghabrao mat. Agar thoda bhi safe khana hai to pehle bachche / budhe / bimaar / pregnant ko do. Ek saath bahut sara mat khao, thoda-thoda karke khao, khana chaba kar khao. Bina paani ke sookha khana zyada mat khao, gala atak sakta hai.",
+        "Bahar / jungle me khana dhoondhna hai to - Jo ped / fal / mushroom tum pakka nahi jaante, usko mat khao - pakka nahi. Keval wahi khao jo tum 100% jaante ho jaise pakka kela, nariyal, pakka aam. Kachcha, kadwa, badboo wala, rang-biranga mushroom / beej kabhi mat khao. Agar doubt hai to mat khao - bhook se zyada zeher khatarnak hai.",
+        "Kharab khana pehchano - Badboo wala, chipchipa, fungus wala, keede wala khana mat khao. Dhoop me pada, paani me bheega, khula hua khana mat khao. Ubla hua paani aur garam khana safe hota hai. Khana banane se pehle haath dho lo, bartan saaf rakho.",
+        "Bina chulhe ke khana - Chana, moongfali, gud, biscuit, sukhe meve bina pakaye kha sakte ho. Chawal / dal ko paani me bhigo kar naram karke kha sakte ho. Aag jalani hai to hawa wali khuli jagah me jalao, band kamre me dhuaan mat bharo, aag bujha kar hi so jao.",
+        "Khana bacha ke rakhna - Roz ka hisaab rakho - aaj kitna khaya, kitna bacha. Chhote-chhote hisse me baanto. Jo khana jaldi kharab hota hai usko pehle khao, sookha ration baad ke liye bacha ke rakho. Kisi ko khana baant te waqt saaf haath se baanto.",
+        "Medical help ke liye - 112 par call karo, paas ke hospital / PHC / ASHA / police ko batao. First Aid Rule: Agar help nahi mil rahi to khud se kaam chalao - ulti / dast / kamzori ho to ORS / namak-chini paani thoda-thoda karke pilao, aaram karwao, jab tak help na aaye tab tak dekhbhal karo, phir jaldi se jaldi verified helpline / doctor se check karwao."
+      ]
+    },
+    {
+      "title": "Chot",
+      "verified": true,
+      "options": [
+        "Chot lag gayi to pahle khoon rokne ke liye saaf kapde se dabao, hilao mat, saaf paani se dhoyo.",
+        "Khoon beh raha hai to - Saaf kapde se dabao, 10 minute tak dabaye rakho, haath mat hatao. Khoon ruk jaye to patti bandho, kas ke mat bandho.",
+        "Haddi tooti lag rahi hai to - Us hisse ko hilao mat, lakdi / scale se sahara dekar bandho, thanda kapda rakho. Khud se seedha karne ki koshish mat karo.",
+        "Jala hai to - Jale hisse par saaf, thanda behta paani kam se kam 20 minute daalo. Barf / barf wala paani, makhan, toothpaste, haldi, tel kuch mat lagao. Behta paani na ho to saaf thanda geela kapda / thanda paani. Jala hissa sujne se pehle anguthi, ghadi, kada utaar do. Chipke hue kapde mat khicho. Thanda karne ke baad saaf plastic wrap ya saaf sookha kapda dheele se dhako. Poore sharir par thanda paani mat daalo (thand lag sakti hai). Bada, gehra, chehre / haath / jodon par jala ho, ya bachha / budha jala ho, to doctor ko zaroor dikhao.",
+        "Behosh / chakkar aa raha hai to - Seedha litao, pair thode upar rakho, bheed mat lagao, hawa aane do. Paani / khana zabardasti mat pilao.",
+        "Chot ke baad dekhbhal - Roz patti badlo, gandagi mat lagne do, bukhar / sujan / badboo aaye to doctor ko dikhao.",
+        "Medical help ke liye - 112 par call karo, paas ke hospital / PHC / ASHA / police ko batao. First Aid Rule: Agar help nahi mil rahi to khud se kaam chalao, jab tak help na aaye tab tak dekhbhal karo."
+      ],
+      "sources": [
+        "NDRF / NDMA",
+        "WHO",
+        "Red Cross First Aid",
+        "British Red Cross - First aid for burns",
+        "NHS - Burns and scalds treatment"
+      ],
+      "audit": "2026-11-28: CPR/burn/rabies/poison lines re-checked against sources listed"
+    },
+    {
+      "title": "Saanp",
+      "source": "Verified Source - NDRF / NDMA + WHO + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Saanp ne kaat liya hai to - Ghabrao mat, daudo mat, kaate hue hisse ko dil se neeche rakho, hilao mat. Kaate ki jagah ko kaato mat, chooso mat, patti kas ke mat bandho.",
+        "Saanp ko pehchano to - Door se photo lo ya rang / nishaan yaad rakho, pakadne ki koshish mat karo. Zehreela hai ya nahi, ye pakka nahi, isliye har kaat ko zehreela maano.",
+        "Bichhu / kida ne kaat liya hai to - Kaate ki jagah ko saaf paani se dho lo, barf / thanda kapda 10 minute rakho, khujlao mat, zeher nikalne ki koshish mat karo.",
+        "Sujan / dard / ulti / saans me takleef ho to - Aaram se litao, kaata hissa hilao mat, kuch khilao / pilao mat, sharab / jadi-booti mat lagao.",
+        "Hospital tak kaise le jao - Jaldi se jaldi hospital le jao, raaste me kaata hissa hilao mat, time yaad rakho - kab kaata tha, ye doctor ko batana hai.",
+        "Medical help ke liye - 112 par call karo, paas ke hospital / PHC / ASHA / police ko batao. First Aid Rule: Agar help nahi mil rahi to khud se kaam chalao, jab tak help na aaye tab tak dekhbhal karo.",
+        "Pehle se tayyari - Raat me torch ke bina mat chalo, jhaadi / andheri jagah me haath mat dalo, ghar ke aas paas saaf rakho, jute / kapde pehenne se pehle jhaad lo."
+      ]
+    },
+    {
+      "title": "Garmi",
+      "keywords": [
+        "garmi",
+        "loo",
+        "heat",
+        "heatstroke",
+        "dhoop"
+      ],
+      "source": "Verified Source - NDRF / NDMA + WHO + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Loo lag jaye to bina doctor ke turant kya karo - Chhaya / thandi jagah me le jao, kapde dheele karo, poora sharir geele kapde se ponchho, haath-pankha / patte se hawa karo, gardan / kakhi / talwe par thanda geela kapda rakho. Behos ho to paani mat pilao, karvat me letayo.",
+        "Loo ke lakshan bina thermometer ke pehchano - Sir bahut garam, chakkar, ulti jaisa lagna, paseena ekdum band, chamdi sukhi-garam, bolna ladkhadana, behoshi jaisa lagna. Ye dikhe to turant samjho Loo lagi hai, wait mat karo.",
+        "ORS packet nahi hai to ghar ka ORS - 1 litre saaf paani me 6 chammach chini / gud + aadha chammach namak + thoda nimbu milao. Thoda-thoda karke pilao. Chawal ka maad, daal ka paani, chhachh bhi kaam aayega. Ek saath bahut mat pilao.",
+        "Bina bijli ke thanda kaise raho - Pankha / cooler ka bharosa mat karo. Mitti / chhappar wale ghar me raho, ped ki chhaya me raho, zameen par geeli chatai bichha ke leto, geela gamchha sir / gardan par rakho. Dopahar 12 se 4 baje bahar mat niklo.",
+        "Bina fridge ke paani thanda + saaf kaise rakho - Matke / ghade me paani rakho, us par geela kapda lapeto, chhaya me rakho. Paani ko kapde se chhano, phir ubalo ya dhoop me bottle rakh ke SODIS karo. Khula paani mat piyo.",
+        "Garmi me bina fridge ke khana kaise bachao - Basi / khatta khana mat khao. Ek time ka hi banao, dhak ke chhaya me rakho. Pyaaz, kachha aam, nimbu, dahi / chhachh, namak-chini paani kaam aayega. Khali pet dhoop me mat niklo.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se thanda karo, jab tak help na aaye tab tak dekhbhal karo, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Thand",
+      "keywords": [
+        "sardi",
+        "thand",
+        "cold",
+        "sheet",
+        "thand lag"
+      ],
+      "source": "Verified Source - NDRF / NDMA + WHO + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Thand lag jaye to bina doctor ke turant kya karo - Geeli / thandi jagah se hatake sukhi garam jagah me le jao, geele kapde turant badlo, sukhe kapde / kambal / plastic se lapeto, haath-pair ko halke se ragdo, garam paani ki bottle / garam kapda gardan / kakhi par rakho. Direct aag ke paas mat bithao, garam paani se nahlayo mat.",
+        "Thand ke lakshan bina thermometer ke pehchano - Lagatar kanpna, haath-pair sunna ho jana, bolna ladkhadana, neend jaisa lagna, sochna slow ho jana, chamdi safed / neeli padna. Ye dikhe to samjho thand lag gayi hai, wait mat karo.",
+        "Bina heater / bijli ke garam kaise raho - Heater ka bharosa mat karo. Ek ke upar ek patle kapde pehno, sir / kaan / haath / pair dhako, hawa andar na aaye isliye darwaza-khidki par kapda / plastic lagao. Ek hi kamre me sab raho, zameen par geeli chatai par mat leto.",
+        "Bina kambal ke garam kaise raho - Kambal nahi hai to newspaper / plastic / sookhe patte / bori ko kapde ke andar / upar lapeto. Do patli chadar ek moti se behtar hai. Pair me 2 jodi moze pehno, sir par topi / gamchha bandho.",
+        "Bina aag ke garam khana / paani - Aag nahi hai to thanda paani ekdum mat piyo, thoda-thoda karke piyo. Gud / chini / namak wala garam paani, daal ka paani, garam doodh jaisa kuch mile to wahi piyo. Khali pet thand me mat raho.",
+        "Thand me bina fridge ke khana kaise bachao - Thand me bhi basi / khatta khana mat khao. Ek time ka hi banao, dhak ke sukhi jagah me rakho. Gud, moongfali, til, aalu, daal, roti jaisa garam dene wala khana kaam aayega. Paani kam mat piyo, thand me bhi paani chahiye.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se garam karo, jab tak help na aaye tab tak dekhbhal karo, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Bukhar",
+      "keywords": [
+        "bukhar",
+        "fever",
+        "bukhar aaya"
+      ],
+      "source": "Verified Source - NDRF / NDMA + WHO + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Bukhar me bina dawai ke turant kya karo - Thanda geela kapda sir / gardan / kakhi par rakho, halka kapda pehnao, hawa wali jagah me letayo. Thoda-thoda karke saaf paani / nimbu-paani pilao. Ek saath bahut paani mat pilao.",
+        "Bukhar badh jaye to khatre ke nishan - Behoshi jaisa lagna, bolna ladkhadana, saans tez chalna, ulti na rukna, sharir par daane, 3 din se zyada bukhar na utarna. Ye dikhe to turant alag rakho, thanda karte raho.",
+        "Bukhar bina thermometer ke kaise pehchano - Sharir bahut garam, sir dard, thand lag ke kanpna, paseena, kamzori, aankh jalna. Haath se gardan / maathe ko chhu ke garam check karo, kanpna dekh ke samjho.",
+        "Bukhar me paani / khana kaise do - Daal ka paani, chawal ka maad, nimbu-paani, gud-namak wala paani thoda-thoda karke do. Basi / khatta / bahut mirchi wala mat do. Khali pet mat rakho, halka khana do.",
+        "Bina dawai ke ghar ka saaf ilaj - Haldi wala garam paani, neem ka paani haath / bartan saaf karne me kaam aayega. Koi anjaan jadi-booti / dawai mat khao, jiska pata nahi usko mat try karo.",
+        "Bina doctor ke bukhar se pehle se kaise bacho - Ganda paani mat piyo, khana dhak ke rakho, haath saaf paani se dhoyo, ganda / basi khana mat khao. Ek aadmi ko bukhar ho to uska bartan / kapda alag rakho.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Pet",
+      "keywords": [
+        "pet kharab",
+        "pet dard",
+        "pet me dard",
+        "ulti",
+        "dast",
+        "loose motion"
+      ],
+      "source": "Verified Source - NDRF / NDMA + WHO + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Ulti / Dast bina dawai ke turant kya karo - Pehle khana band karo, ORS ka ghol (ya saaf paani) thoda-thoda karke pilao. Ulti aaye to aage jhuka ke bithao, letna ho to karvat me letayo taaki saans na ruke. Ganda kapda turant alag karo.",
+        "ORS packet nahi hai to ghar ka ORS - 1 litre saaf paani me 6 chammach chini / gud + aadha chammach namak + thoda nimbu milao. Thoda-thoda karke pilao, ek saath bahut mat pilao. Chawal ka maad, daal ka paani, chhachh bhi kaam aayega.",
+        "Khatre ke nishan - Khoon wali ulti / dast, pet bahut zyada phoolna, 1 din se zyada dast na rukna, behoshi jaisa lagna, paani pee hi na paana, bachha / budha bahut kamzor ho jana. Ye dikhe to turant alag rakho, paani dete raho.",
+        "Pet kharab / pet dard kaise pehchano - Pet me marod, dard, gas, bhari pan, baar-baar toilet jana, ulti jaisa lagna, kamzori. Pet ko haath se dabake dekho kahan dard hai, bukhar hai ya nahi ye bhi dekho.",
+        "Pet kharab me khana / paani kaise do - Daal ka paani, chawal ka maad, roti ka patla tukda, kela jaisa halka khana do. Basi / khatta / bahut mirchi / tala hua mat do. Paani ubal ke / chhan ke pilao, ek hi bartan se sab mat piyo.",
+        "Bina doctor ke pet kharab se pehle se kaise bacho - Ganda paani mat piyo, khana dhak ke rakho, haath saaf paani se dhoyo, ganda / basi / khatta khana mat khao. Ek aadmi ko pet kharab ho to uska bartan / kapda alag rakho.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Kutta",
+      "keywords": [
+        "kutta",
+        "kutte",
+        "janwar",
+        "katna",
+        "kaat liya",
+        "kutta kata"
+      ],
+      "verified": true,
+      "options": [
+        "Katne par turant kya karo - Ghabrao mat, bhago mat. Ghaw ko saaf behte paani aur sabun se kam se kam 15 minute dhoyo. Mitti / haldi / mirchi / ped ka ras mat lagao. Ghaw par kasa hua bandh mat bandho, halka saaf kapda rakho. DHONE KE BAAD BHI TURANT HOSPITAL JAO - rabies ka vaccine (aur zarurat par immunoglobulin) bina deri ke lagna zaroori hai, kutta swasth dikhe tab bhi. Rabies ke lakshan aa jaane ke baad ilaaj nahi hota, vaccine hi bachav hai.",
+        "Ghaw ko bina dawai ke kaise saaf rakho - Saaf paani se dho ke saaf sukha kapda se halke se dhak ke rakho. Ghaw ko baar-baar haath mat lagao, ganda kapda mat lagao. Ghaw ke aas-paas laal / soojan / peep aaye to samjho infection hai.",
+        "Rabies ke lakshan kaise pehchano - Bukhar, sir dard, ghabrahat, paani se darr lagna, muh se jhaag, bolna ladkhadana, behoshi jaisa lagna. Kutte me bhi - muh se jhaag, pagal jaisa bhonkna, bina wajah katna. Ye dikhe to turant alag rakho. Lakshan aa jaayen to ilaaj nahi hota - isliye katne ke turant baad vaccine lena zaroori hai.",
+        "Katne ke baad khana / paani kaise do - Thoda-thoda karke saaf paani / nimbu-paani pilao. Halka khana do - daal ka paani, roti ka patla tukda. Basi / khatta mat do. Behos ho to paani mat pilao, karvat me letayo.",
+        "Jungli janwar se kaise bacho - Raat me akele jungle / khet me mat jao, aag / roshni / awaaz se janwar door rehta hai. Janwar dikhe to peeth dikha ke bhago mat, dheere-dheere peeche hato, aankh me aankh mat milao.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. Ghaw ko 15 minute dhoke saaf dhako, phir jaise bhi ho nazdiki hospital / PHC pahucho - vaccine ke liye der mat karo.",
+        "Bina doctor ke katne se pehle se kaise bacho - Anjaan kutte / janwar ke paas mat jao, usko chhedo mat, khana chheen ne mat jao. Bachhe ko akela janwar ke paas mat chhodo. Raat me bina roshni ke bahar mat jao."
+      ],
+      "sources": [
+        "NDRF / NDMA",
+        "WHO",
+        "Red Cross First Aid",
+        "WHO - Rabies fact sheet and PEP guidance",
+        "PMC10752235 - Rabies PEP review (peer-reviewed)"
+      ],
+      "audit": "2026-11-28: CPR/burn/rabies/poison lines re-checked against sources listed"
+    },
+    {
+      "title": "Rasta",
+      "keywords": [
+        "rasta",
+        "bhatak",
+        "bhatak gaya",
+        "jungle",
+        "fas gaya",
+        "rasta bhool"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Army Survival Manual",
+      "verified": true,
+      "options": [
+        "Bhatak gaye to pehle kya karo - Ghabrao mat, bhago mat, wahin ruk jao. Thandi jagah me baitho, saans lo, paani piyo. Idhar-udhar bhagne se aur bhatak jaoge, thak jaoge.",
+        "Bina phone ke help kaise bulao - Teen baar seeti / awaaz lagao, ruk ke suno, fir teen baar lagao. Kapda uchi jagah par tango, aag ka dhuan karo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / aaram dete raho, tab tak help ke liye koshish karte raho.",
+        "Rasta bina GPS ke kaise dhoondo - Suraj subah purab me, shaam pashchim me hota hai. Nadi / nala neeche gaon ki taraf jata hai. Ped ka ghana hissa dakshin ki taraf hota hai. Uchi jagah par chadh ke dekho, dhuan / ghar dikhe to udhar jao.",
+        "Raat me jungle me kaise raho - Andhera hone se pehle sukhi jagah dhoondo, ped ke neeche mat soyo, patte / ghaas bicha ke soyo. Aag jalao to janwar door rahega, aag ko bujhne mat do, geele patte mat jalao.",
+        "Jungle me paani / khana kaise dhoondo - Nadi / jharna ka paani ubal ke / chhan ke piyo. Anjaan fal / patta mat khao. Pakka fal / nariyal jiska pata hai wahi khao. Khana bacha ke rakho, thoda-thoda karke khao.",
+        "Janwar / khatre se kaise bacho - Raat me akele mat ghumo, lathi saath rakho, awaaz karte raho. Saanp / kutta dikhe to peeth dikha ke bhago mat, dheere-dheere peeche hato. Geeli / andheri jagah me haath mat dalo.",
+        "Bina phone ke bhatakne se pehle se kaise bacho - Akela jungle / pahad me mat jao, kisi ko bata ke jao kidhar ja rahe ho. Ped par nishan / kapde ka tukda bandh ke jao, paani ki bottle saath rakho."
+      ]
+    },
+    {
+      "title": "Gas",
+      "keywords": [
+        "gas",
+        "gas leak",
+        "cylinder",
+        "gas badboo"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Gas leak me fas gaye to pehle 5 minute me kya karo - Ghabrao mat, bhago mat, muh ko geele kapde se dhako, khidki / darwaza kholo, bahar ki taraf jao. Bijli ka switch mat chhedo.",
+        "Gas leak kaise pehchano - Ajeeb si badboo, aankh jalan, gale me kharash, khansi, sir dard, chakkar. Ye lage to samjho gas leak hai, wahin mat khade raho.",
+        "Kamre me gas bhar gaya to kya karo - Aag / mombatti mat jalao, switch mat dabao, darwaza / khidki kholo, bahar niklo. Cylinder hai to haath se band karne ki koshish mat karo agar gas zyada hai.",
+        "Bahar nikalne ka rasta band ho to kya karo - Darwaze ke neeche geela kapda lagao, khidki kholo, kapda hila ke ishara karo, awaaz lagao. Neeche jhuk ke baitho.",
+        "Gas se saans me dikkat ho to kya karo - Khuli hawa me le jao, seedha letayo, kapde dheele karo, muh saaf karo. Behos ho to karvat me letayo, paani mat pilao.",
+        "Gas ke baad khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Basi / khatta mat do. Aankh jal rahi ho to saaf paani se dhoyo, haath se ragdo mat.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Dhua",
+      "keywords": [
+        "dhua",
+        "dum",
+        "dum ghutna",
+        "saans",
+        "saans ruk"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Dhua me fas gaye to pehle 5 minute me kya karo - Ghabrao mat, bhago mat, neeche jhuk jao, muh ko geele kapde se dhako, khidki / darwaza kholo, bahar ki taraf jao.",
+        "Dhua / Dum ghutna kaise pehchano - Aankh jalan, gale me kharash, khansi, sir dard, chakkar, saans lene me dikkat, aankh se paani aana. Ye lage to samjho dhua hai, wahin mat khade raho.",
+        "Kamre me dhua bhar gaya to kya karo - Darwaza / khidki kholo, neeche jhuk ke chalo, dhua upar rehta hai. Darwaze ke neeche geela kapda lagao, bahar nikalne ki koshish karo.",
+        "Bahar nikalne ka rasta band ho to kya karo - Khidki kholo, kapda hila ke ishara karo, awaaz lagao, neeche jhuk ke baitho. Lift mat lo, seedhi se jao.",
+        "Saans ruk raha ho / behos ho raha ho to kya karo - Khuli hawa me le jao, seedha letayo, kapde dheele karo, muh saaf karo. Behos ho to karvat me letayo, paani mat pilao.",
+        "Dhua ke baad khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Basi / khatta mat do. Aankh jal rahi ho to saaf paani se dhoyo, haath se ragdo mat.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Haddi",
+      "keywords": [
+        "haddi",
+        "haddi toot",
+        "haddi tooti",
+        "pair toot",
+        "haath toot"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Haddi toot gayi to pehle 5 minute me kya karo - Ghabrao mat, hilao mat, tooti hui jagah ko seedha rakho, kapde dheele karo, thanda kapda rakho. Khud se seedha karne ki koshish mat karo.",
+        "Haddi tooti hai kaise pehchano - Tedha dikhega, hilane par bahut dard, soojan, neela padna, haath / pair kaam na karna. Ye lage to samjho haddi tooti hai, hilana band karo.",
+        "Bina plaster ke haddi ko kaise sambhalo - Lathi / lakdi / kitaab ko saaf kapde se bandh ke sahara do. Tooti jagah ke upar aur neeche dono taraf bandho, bahut tight mat bandho. Haath tootne par haath ko gale me kapde se latkao.",
+        "Haddi tooti ho to hilana kab mana hai - Tedhi haddi ko seedha mat karo, zor se dabao mat, khade hone ki koshish mat karo. Chalne me dard ho to lathi ka sahara lo, akele mat chalo.",
+        "Haddi wale me khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Behos ho to paani mat pilao, karvat me letayo. Dard zyada ho to aaram karne do, hilao mat.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Moch",
+      "keywords": [
+        "moch",
+        "moch aa gayi",
+        "moch aayi",
+        "jod mud"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Moch aa gayi to pehle 5 minute me kya karo - Ghabrao mat, hilao mat, moch wali jagah ko seedha rakho, kapde dheele karo, baith jao. Zor se chalane / hilane ki koshish mat karo.",
+        "Moch hai kaise pehchano - Jod mud gaya jaisa lagega, dard + soojan, hilane par dard, par tedha nahi dikhega. Haddi tooti ho to tedha dikhta hai, moch me tedha nahi dikhta.",
+        "Moch wali jagah ko hilne se kaise roko - Saaf kapde se halke se bandho, bahut tight mat bandho, lathi ka sahara lo. Pair ki moch hai to pair ko upar rakho, haath ki moch hai to haath ko gale me kapde se latkao.",
+        "Moch me soojan kaise kam karo - Moch me haddi tooti nahi hoti, isliye thanda kapda lagana sahi hai. Thanda geela kapda 10 minute rakho, fir hatao, fir rakho. Garam paani mat lagao.",
+        "Moch ke baad chalna / kaam kaise karo - 1 din hilao mat, dard kam ho to dheere-dheere hilao, ekdum se zor mat lagao. Chalne me dard ho to lathi ka sahara lo, akele mat chalo.",
+        "Moch wale me khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Behos ho to paani mat pilao, karvat me letayo. Dard zyada ho to aaram karne do.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Dard",
+      "keywords": [
+        "dard sujan",
+        "soojan",
+        "sujan",
+        "dard ho raha"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Dard sujan ho gaya to pehle 5 minute me kya karo - Ghabrao mat, hilao mat, dard wali jagah ko seedha rakho, kapde dheele karo, baith jao. Zor se dabao mat, hilane ki koshish mat karo.",
+        "Dard sujan kaise pehchano - Dard wali jagah laal / garam / phooli hui lagegi, chhune par dard, hilane par dard. Haddi tooti ho to tedha dikhega, moch me jod mud gaya lagega, dard sujan me sirf dard + soojan dikhega.",
+        "Dard wali jagah ko hilne se kaise roko - Saaf kapde se halke se bandho, bahut tight mat bandho, lathi ka sahara lo. Pair hai to pair ko upar rakho, haath hai to haath ko gale me kapde se latkao.",
+        "Sujan kaise kam karo - Thanda geela kapda 10 minute rakho, fir hatao, fir rakho. Garam paani mat lagao. Dard wali jagah ko baar-baar dabao mat.",
+        "Dard me chalna / kaam kaise karo - 1 din hilao mat, dard kam ho to dheere-dheere hilao, ekdum se zor mat lagao. Chalne me dard ho to lathi ka sahara lo, akele mat chalo.",
+        "Dard wale me khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Behos ho to paani mat pilao, karvat me letayo. Dard zyada ho to aaram karne do.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Zehar",
+      "keywords": [
+        "zehar",
+        "zehreela",
+        "zehreela khana",
+        "zehreela paani",
+        "poison"
+      ],
+      "verified": true,
+      "options": [
+        "Zehar kha liya / pee liya to pehle 5 minute me kya karo - Ghabrao mat. Ulti karane ki koshish KABHI mat karo (ungli, namak-paani, kuch bhi). Turant National Poisons Information Centre (AIIMS Delhi) ko call karo - toll-free 1800-116-117, 24x7 - ya 112. Kya khaya / piya, kitna aur kab - ye yaad rakho, dabba / patta / bottle saath rakho. Khuli hawa me bithao. Paani dena hai ya nahi - agla option dekho.",
+        "Zehar kaise pehchano - Muh / pet me tez jalan, ulti, dast, chakkar, saans me dikkat, aankh dhundhli, behoshi jaisa lagna, muh se jhaag. Ye lage to samjho zehar hai, wahin mat khade raho.",
+        "Zehreela khana kha liya to kya karo - Ulti mat karwao. Bacha hua khana / packet alag rakho aur 1800-116-117 par batao, wo batayenge kya karna hai. Hosh me ho to aage jhuka ke bithao; behosh ho to karvat me letayo.",
+        "Zehreela paani pee liya to kya karo - Ulti mat karwao. Paani ka bartan alag rakho, koi aur usko mat piye. 1800-116-117 par bataao kya piya.",
+        "Zehar se saans / aankh / skin me dikkat ho to kya karo - Khuli hawa me le jao, kapde dheele karo. Aankh me gaya ho to saaf behte paani se 15-20 minute dhoyo, haath se ragdo mat. Skin / kapde par gaya ho to kapde utaar ke 15-20 minute paani se dhoyo. Phir helpline / doctor ko batao.",
+        "Zehar wale ko paani / khana kab do - Ulti nahi karwani. Hosh me ho aur nigal paa raha ho, aur zehar jalan wala / tez (acid, safai ka cleaner, kitnashak) ho to thode ghoont paani ya doodh de sakte ho. Agar zehar mitti ka tel, petrol, thinner jaisa ho to kuch bhi mat pilao. Pata na ho to helpline ki salah tak kuch mat pilao. Behosh ho, jhatke aa rahe hon ya nigal na paa raha ho to kuch bhi mat pilao.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ],
+      "sources": [
+        "NDRF / NDMA",
+        "Red Cross First Aid",
+        "AIIMS NPIC (National Poisons Information Centre) - helpline 1800-116-117",
+        "Poison control first-aid guidance (poison.org / EPA labels)"
+      ],
+      "audit": "2026-11-28: CPR/burn/rabies/poison lines re-checked against sources listed"
+    },
+    {
+      "title": "Behosh",
+      "keywords": [
+        "behosh",
+        "chakkar",
+        "chakkar aa raha",
+        "thakawat",
+        "behoshi"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Behosh ho gaya / chakkar aa raha to pehle 5 minute me kya karo - Ghabrao mat, bhago mat, khuli hawa me le jao, seedha letayo, kapde dheele karo, muh saaf karo. Paani mat pilao jab tak hosh na aaye.",
+        "Behosh / chakkar kaise pehchano - Aankh ke aage andhera, kaan me seeti, paseena, haath pair thande, bolna ladkhadana, khada na ho paana. Ye lage to samjho behosh hone wala hai, turant bithao / letayo.",
+        "Behosh aadmi ko kaise sambhalo - Seedha letayo, pair ko thoda upar rakho, kapde dheele karo, muh me kuch mat dalo. Behos ho to karvat me letayo, paani mat pilao. Hosh aaye to dheere se bithao.",
+        "Chakkar aa raha ho to kya karo - Baith jao / let jao, sir ko ghutno ke beech jhukao, dheere saans lo, khuli hawa me jao. Khade mat raho, akele mat chalo.",
+        "Behosh hone ke baad saans kaise check karo - Muh ke paas haath rakh ke saans check karo, seena upar neeche ho raha hai ya nahi dekho. Saans ruk rahi ho to muh saaf karo, kapde dheele karo.",
+        "Behosh wale me khana / paani kaise do - Hosh aane ke baad hi thoda-thoda karke saaf paani pilao, halka khana do. Behos me kuch mat pilao, kuch mat khilao. Basi / khatta mat do.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Aankh",
+      "keywords": [
+        "aankh",
+        "aankh me",
+        "aankh me kuch"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Aankh me kuch ghus gaya to pehle 5 minute me kya karo - Ghabrao mat, aankh ko ragdo mat, haath saaf karo, halke se aankh band karo, khuli hawa me baitho. Ragadne se aankh aur kharab hogi.",
+        "Aankh me kya ghusa hai kaise pehchano - Dhool / mitti ho to aankh laal + paani aayega, keeda / kachra ho to chubhan + dard, dhua / gas ho to jalan + paani. Aankh khol ke aaine me dekho ya dusre se dekhne ko bolo.",
+        "Aankh me dhool / mitti ghus gayi to kya karo - Haath se ragdo mat, saaf paani se halke se dhoyo, upar se neeche ki taraf paani dalo. Paani na ho to saaf kapde se kone se halke se nikalo.",
+        "Aankh me keeda / kachra ghus gaya to kya karo - Ragdo mat, aankh ko band karke aasu aane do, saaf paani se dhoyo. Nikle nahi to saaf kapde se aankh ko halke se dhak ke rakho, zor se dabao mat.",
+        "Aankh me dhua / gas / zehreela paani gaya to kya karo - Saaf behte paani se 15-20 minute tak dhoyo, ragdo mat, aankh band rakho. Dard zyada ho to andheri jagah me baitho, roshni me mat dekho.",
+        "Aankh wale me khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Aankh band rakho, aaram karne do. Basi / khatta mat do.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Kaan",
+      "keywords": [
+        "kaan",
+        "kaan me",
+        "kaan me kuch"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Kaan me kuch ghus gaya to pehle 5 minute me kya karo - Ghabrao mat, kaan me ungli / lathi / koi patli cheez mat dalo, kaan ko haath se dabao mat, jhuke hue kaan ko neeche ki taraf rakho. Zor se hilao mat.",
+        "Kaan me kya ghusa hai kaise pehchano - Paani gaya ho to kaan band + gunj jaisa lagega, keeda gaya ho to hilna / katna jaisa lagega, mitti / kachra gaya ho to dard + kam sunai dega. Kaan ko khinch ke dekho ya dusre se dekhne ko bolo.",
+        "Kaan me paani chala gaya to kya karo - Jis kaan me paani hai usko neeche ki taraf jhukao, halke se kaan ko khincho, ek pair par kudne ki koshish mat karo. Saaf kapde se bahar wala paani ponchho, andar ungli mat dalo.",
+        "Kaan me keeda / kachra ghus gaya to kya karo - Kaan me kuch mat dalo, kaan ko neeche jhukao, halki roshni kaan ke paas rakho. Keeda bahar na aaye to kaan ko saaf kapde se halke se dhak ke rakho, zor se dabao mat.",
+        "Kaan me dard / khoon aa raha ho to kya karo - Saaf kapde se bahar se halke se ponchho, andar kuch mat dalo, kaan ko dhak ke rakho. Dard zyada ho to aaram karne do, hilao mat.",
+        "Kaan wale me khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Kaan ko band rakho, aaram karne do. Basi / khatta mat do.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Naak",
+      "keywords": [
+        "naak",
+        "naak me",
+        "naak me kuch",
+        "naak se khoon"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Naak me kuch ghus gaya to pehle 5 minute me kya karo - Ghabrao mat, naak me ungli / lathi / koi patli cheez mat dalo, naak ko zor se dabao mat, muh se saans lo. Zor se chheenko mat, bhago mat.",
+        "Naak me kya ghusa hai kaise pehchano - Mitti / kachra gaya ho to naak band + dard, keeda gaya ho to hilna / katna jaisa lagega, khoon aa raha ho to naak se khoon + dard. Naak ko halke se dekhne ko bolo, andar jhanko mat.",
+        "Naak me mitti / kachra ghus gaya to kya karo - Naak me kuch mat dalo, muh se saans lo, halke se naak ko neeche jhukao. Dusri wali naak band karke halke se phoonk marne ko bolo, zor se mat phoonko.",
+        "Naak me keeda ghus gaya to kya karo - Naak me kuch mat dalo, muh se saans lo, naak ko neeche jhukao. Keeda bahar na aaye to naak ko saaf kapde se halke se dhak ke rakho, zor se dabao mat.",
+        "Naak se khoon aa raha ho to kya karo - Aage jhuk ke baitho, muh se saans lo, naak ke neeche wale hisse ko halke se dabao, saaf kapde se bahar wala khoon ponchho. Peeche ki taraf sir mat jhukao, naak me kapda mat thoonso.",
+        "Naak wale me khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Naak ko band rakho, aaram karne do. Basi / khatta mat do.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Bachha",
+      "keywords": [
+        "bachha",
+        "bacha",
+        "chota bachha",
+        "bachha bimar"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Bachha fas gaya / bimar ho gaya to pehle 5 minute me kya karo - Ghabrao mat, bachhe ko god me lo, khuli hawa me le jao, kapde dheele karo, muh saaf karo. Bachhe ko akele mat chhodo, bhago mat.",
+        "Bachha kya hua kaise pehchano - Rona band na ho, saans tez / dhimi, bukhar / thand, ulti / dast, chakkar, khana na kha raha. Ye lage to samjho bachhe ko dekhbhal chahiye, wahin mat khade raho.",
+        "Bachhe ko saans / hawa kaise do - Khuli hawa me le jao, kapde dheele karo, muh me kuch mat dalo. Behos ho to karvat me letayo, paani mat pilao.",
+        "Bachhe ko bukhar / thand lage to kya karo - Thanda geela kapda maathe par rakho, kapde dheele karo, khuli hawa me rakho. Garam paani mat dalo, zor se dabao mat.",
+        "Bachhe ko chot / dard ho to kya karo - Chot wali jagah ko hilao mat, saaf kapde se halke se bandho, god me rakho. Dard zyada ho to aaram karne do, hilane ki koshish mat karo.",
+        "Bachhe ko khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Behos ho to kuch mat pilao. Basi / khatta / mirchi wala mat do.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Budha",
+      "keywords": [
+        "budha",
+        "buzurg",
+        "buda",
+        "budha bimar",
+        "dada",
+        "dadi"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Budha fas gaya / bimar ho gaya to pehle 5 minute me kya karo - Ghabrao mat, budhe ko dheere se bithao / letayo, khuli hawa me le jao, kapde dheele karo, muh saaf karo. Budhe ko akele mat chhodo, bhago mat, zor se uthao mat.",
+        "Budhe ko kya hua kaise pehchano - Saans tez / dhimi, chakkar, bukhar / thand, ulti / dast, bolna ladkhadana, khada na ho paana. Ye lage to samjho budhe ko dekhbhal chahiye, wahin mat khade raho.",
+        "Budhe ko saans / hawa kaise do - Khuli hawa me le jao, kapde dheele karo, muh me kuch mat dalo. Behos ho to karvat me letayo, paani mat pilao.",
+        "Budhe ko bukhar / thand lage to kya karo - Thanda geela kapda maathe par rakho, kapde dheele karo, khuli hawa me rakho. Garam paani mat dalo, zor se dabao mat. Kambal se dhak ke rakho.",
+        "Budhe ko chot / dard ho to kya karo - Chot wali jagah ko hilao mat, saaf kapde se halke se bandho, dheere se letayo. Dard zyada ho to aaram karne do, hilane ki koshish mat karo.",
+        "Budhe ko khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Behos ho to kuch mat pilao. Basi / khatta / mirchi wala mat do.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Garbhvati",
+      "keywords": [
+        "garbhvati",
+        "pregnant",
+        "garbh"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Garbhvati fas gayi / bimar ho gayi to pehle 5 minute me kya karo - Ghabrao mat, garbhvati ko dheere se bithao / letayo, khuli hawa me le jao, kapde dheele karo, muh saaf karo. Garbhvati ko akele mat chhodo, bhago mat, zor se uthao mat.",
+        "Garbhvati ko kya hua kaise pehchano - Saans tez / dhimi, chakkar, bukhar / thand, ulti / dast, pet me tez dard, khoon, paani nikalna. Ye lage to samjho garbhvati ko dekhbhal chahiye, wahin mat khade raho.",
+        "Garbhvati ko saans / hawa kaise do - Khuli hawa me le jao, kapde dheele karo, muh me kuch mat dalo. Behos ho to karvat me letayo, paani mat pilao. Baayein karvat me letana sahi rahega.",
+        "Garbhvati ko bukhar / thand lage to kya karo - Thanda geela kapda maathe par rakho, kapde dheele karo, khuli hawa me rakho. Garam paani mat dalo, zor se dabao mat. Kambal se dhak ke rakho.",
+        "Garbhvati ko pet me dard / khoon ho to kya karo - Hilao mat, dheere se letayo, pair ko thoda upar rakho, saaf kapde se bahar wala khoon ponchho. Pet ko dabao mat, andar kuch mat dalo.",
+        "Garbhvati ko khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Behos ho to kuch mat pilao. Basi / khatta / mirchi wala mat do.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Binaaag",
+      "keywords": [
+        "bina aag",
+        "bina aag ke khana",
+        "aag nahi"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Bina aag ke fas gaye to pehle 5 minute me kya karo - Ghabrao mat, bhago mat, khana band mat karo, saaf paani dhoondho, khuli hawa me baitho. Basi / khatta khana mat khao, pehle paani piyo.",
+        "Bina aag ke kya kha sakte ho kaise pehchano - Pakka phal, kachcha sabzi jo dhuli ho, bhuna hua anaj, sukha khana, saaf paani. Basi / khatta / badbu wala mat khao, wo zehar jaisa hai.",
+        "Bina aag ke khana kaise saaf karo - Saaf paani se 2-3 baar dhoyo, saaf kapde se ponchho, ganda paani mat use karo. Haath saaf karo, bartan saaf karo.",
+        "Bina aag ke paani kaise saaf karo - Saaf kapde se chhano, thoda der rakh ke upar wala paani lo, dhoop me rakho. Ganda / badbu wala paani mat piyo, wo peene se pet kharab hoga.",
+        "Bina aag ke khana kaise rakho - Saaf kapde me bandh ke rakho, dhoop / garmi se bachao, keede se bachao. Bacha hua khana agle din mat khao, pehle soongh ke dekho.",
+        "Bina aag wale me khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Behos ho to kuch mat pilao. Basi / khatta / mirchi wala mat do.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Binabijli",
+      "keywords": [
+        "bina bijli",
+        "bijli nahi",
+        "bijli gayi",
+        "light nahi"
+      ],
+      "source": "Verified Source - NDRF / NDMA + Red Cross First Aid",
+      "verified": true,
+      "options": [
+        "Bina bijli ke fas gaye to pehle 5 minute me kya karo - Ghabrao mat, bhago mat, andhere me bhago mat, ek jagah baitho, saaf paani dhoondho, khuli hawa me baitho. Tooti hui taar / bijli ke khambhe se door raho.",
+        "Bina bijli ke kya khatra hai kaise pehchano - Andhera, paani band, khana kharab hona, saans me garmi, raat me girna. Tooti taar dikhe, paani me taar gire to usse door raho, chhuo mat.",
+        "Bina bijli ke raat me kaise raho - Ek jagah raho, mombatti / diya jalana ho to door rakh ke jalao, kapde se door rakho. Raat me akele mat chalo, lathi ka sahara lo.",
+        "Bina bijli ke paani kaise bachao - Saaf paani ko dhak ke rakho, thoda-thoda karke piyo, ganda paani mat piyo. Paani ko saaf kapde se chhano, dhoop me rakho.",
+        "Bina bijli ke khana kaise rakho - Khana ko saaf kapde me bandh ke rakho, dhoop / garmi se bachao, keede se bachao. Bacha hua khana agle din mat khao, pehle soongh ke dekho.",
+        "Bina bijli wale me khana / paani kaise do - Thoda-thoda karke saaf paani pilao, halka khana do. Behos ho to kuch mat pilao. Basi / khatta / mirchi wala mat do.",
+        "Bina phone ke help kaise bulao - Paas ke ghar / khet me awaaz lagao, kapda hila ke ishara karo, kisi ko bhejo. First Aid Rule: Agar koi madad na mile to khud se dekhbhal karo, jab tak help na aaye tab tak paani / saafai / aaram dete raho, tab tak help ke liye koshish karte raho."
+      ]
+    },
+    {
+      "title": "Nuclear",
+      "keywords": [
+        "nuclear",
+        "radiation",
+        "fallout",
+        "parmanu",
+        "vikiran"
+      ],
+      "sources": [
+        "NDMA / NDRF Guidelines",
+        "WHO Radiation Safety Guidance"
+      ],
+      "verified": true,
+      "options": [
+        "Radiation / nuclear alert aate hi turant pakki imarat ya basement / andarooni kamre me jao. Khidki-darwaze band karo aur hawa/ventilation turant band karo.",
+        "Bahar dhool ya fallout ke sampark me aaye ho to bahar ke kapde utaar kar alag rakho, haath-muh aur khuli twacha ko sabun-paani se dhoyo. Aankh me kuch gaya ho to saaf paani se dhoyo, ragdo mat.",
+        "Khula rakha khana/paani mat lo; band dabba ya ubla/surakshit paani hi lo. Official emergency alert / helpline (112) ka intezar karo; bina pushti koi dawai ya iodine khud se mat lo.",
+        "Jab tak official alert na aaye andar hi raho - kam se kam 24 ghante, ho sake to 48 tak. Shuruaati ghanto me fallout sabse khatarnak hota hai. Ghar ke beech ke ya neeche ke kamre me raho; jitni mote deewaren beech me ho utna bachaav.",
+        "Dhool se bachne ke liye naak-muh par geela kapda / mask rakho. Bahar pehne kapde band bag me alag rakho. Baal dhona ho to sirf shampoo se dhoyo, conditioner mat lagao; twacha ragdo mat.",
+        "Battery wala ya hand-crank radio rakho taaki network band hone par bhi official alert sun sako. Jaanwar andar rakho. Bachche, buzurg aur garbhvati ko sabse surakshit kone me rakho aur bahar nikalne ka faisla sirf official salah par lo."
+      ]
+    },
+    {
+      "title": "Shelter",
+      "keywords": [
+        "shelter",
+        "tent",
+        "jugaad",
+        "aashray",
+        "tirpal"
+      ],
+      "sources": [
+        "NDMA / NDRF Shelter Guidance",
+        "Red Cross Emergency Shelter Guide"
+      ],
+      "verified": true,
+      "options": [
+        "Girne wale ped, khambe, deewar, nadi kinare ya neeche gaddhe se door unchi aur mazboot jagah chuno.",
+        "Tirpal, moti plastic, chadar ya bori ko rassi/lakdi se dhalwan (slant) me bandho taaki baarish ka paani rukhe nahi. Zameen ki thand/nami se bachne ke liye neeche sookhe patte, gatta, bori ya chatai bichhao.",
+        "Shelter ke andar aag ya chulha jalana ho to hawa nikalne ki jagah zaroor rakho taaki dhuaan/dum ghutne ka khatra na ho. Raat me suraksha ke liye zameen par seedhe khula mat soyo.",
+        "Shelter ka darwaza hawa ki ulti disha me rakho. Shelter ke chaaro taraf chhoti naali khod do taaki barish ka paani andar na aaye. Raat ko group me ho to ek vyakti baari-baari se jaagta rahe.",
+        "Garam rehne ke liye zameen se bachaav sabse zaroori hai - neeche sookhe patte/bori/chatai bichhao. Kapde parat-dar pehno, sir dhako, geela kapda turant badlo. Group me paas-paas soyo taaki sharir ki garmi bachi rahe.",
+        "Soone se pehle jagah dekh lo - patthar/patte palat kar keede, saanp, bichhoo check karo. Khana shelter ke andar mat rakho, door oonchi jagah latka kar rakho. Zameen par seedhe haath-pair khule mat chhodo."
+      ]
+    },
+    {
+      "title": "Doomsday",
+      "keywords": [
+        "doomsday",
+        "collapse",
+        "grid down",
+        "tower band",
+        "infrastructure",
+        "bina internet bijli"
+      ],
+      "sources": [
+        "NDMA Disaster Management Principles",
+        "WHO Emergency Preparedness"
+      ],
+      "verified": true,
+      "options": [
+        "Bijli, internet ya tower band hone par sabse pehle surakshit jagah, saaf paani, sookha/surakshit khana, aur chot/bimar ki dekhbhal par dhyan do.",
+        "Phone/laptop ki battery bachane ke liye brightness kam rakho, zaroorat na ho to radio/network/screen band rakho, aur zaroori guides/notes ka offline ya paper backup surakshit rakho.",
+        "Afwah ya bina jaanch ki cheez par bharosa mat karo. Paani ko chhan kar/ubal kar hi piyo, aur madad/sanket ke liye local safe group ya helpline (112) se judne ki koshish karo.",
+        "Paani sabse pehle: peene ke liye kam se kam 2-3 litre per insaan per din rakho (garmi, bimar ya bachche ko zyada). Paani hamesha chhan kar aur ubal kar piyo. Khana pehle wo khao jo jaldi kharab hota hai.",
+        "Safai se bimari rokni hai: khane se pehle aur shauch ke baad haath sabun ya raakh se dhoyo. Shauch ki jagah paani ke srot se kam se kam 30 meter door rakho, gadda khod kar mitti se dhako. Khana poora pakao.",
+        "Bina tower sampark ke liye battery radio rakho, ek tay ki hui milne ki jagah group me batao, aur paper par note chhodo. Madad ke sanket ke liye teen baar seeti / teen baar aag-dhuaan / sheeshe se roshni ka ishara karo."
+      ]
+    },
+    {
+      "title": "Leadership",
+      "keywords": [
+        "leadership",
+        "management",
+        "group",
+        "team",
+        "kaam baantna",
+        "faisle",
+        "hisab"
+      ],
+      "sources": [
+        "NDMA Community Response Guidance",
+        "Red Cross Emergency Management"
+      ],
+      "verified": true,
+      "options": [
+        "Sankat ke samay shant rehkar sabko chhote, saaf kaam baanto—jaise paani/khana sambhalna, suraksha dekhna, aur bachho/buzurgon/bimar ki madad.",
+        "Roz ka paani aur khana likh kar hisaab rakho taaki achanak khatam na ho; pehle bachho, buzurgon, bimar aur garbhvati ki zaroorat dekho.",
+        "Kisi bhi bade faisle se pehle khatre aur backup option par baat karo; ghabrahat failane wali afwahon ko roko aur sabki suraksha ko priority do.",
+        "Sabhi kaam baari-baari se karwao (pehra, paani, khana, bachon ki dekhbhal). Thakan me galti badhti hai, isliye ek hi vyakti par sab kuch mat daalo aur sabko neend ka mauka do.",
+        "Jhagda ho to dono ki baat shant ho kar suno aur khana-paani sabke saamne barabar baanto. Niyam sabke saamne tay karo; niyam todne par group milkar faisla le, akele nahi.",
+        "Roz ek baar sabki sehat dekho - bukhar, chot, dehydration, mann ki halat. Sabke naamo ki list rakho taaki koi gum na ho; do-do ki jodi (buddy system) bana kar kaam karo aur akele kisi ko door mat bhejo."
+      ]
+    },
+    {
+      "title": "Device Safety",
+      "keywords": [
+        "shock",
+        "electric shock",
+        "current",
+        "device safety",
+        "radiation device",
+        "charging shock",
+        "bijli ka jhatka"
+      ],
+      "sources": [
+        "NDMA Electrical Safety Guidelines",
+        "WHO EMF & Device Safety Guidance"
+      ],
+      "verified": true,
+      "options": [
+        "Geele haath, geele farsh ya baarish/baadh ke paani me charger, plug, switch ya damaged cable ko mat chhuo. Kisi ko current lage to pehle main switch/source band karo, sookhi lakdi/plastic se alag karo.",
+        "Phate/khule taar ya garam hote charger/device ka istemal turant band karo; uske upar kapda ya blanket mat rakho.",
+        "Phone/device ko der tak sine/takiye ke neeche rakh kar mat chalao ya charge karo; hawa aane wali jagah par rakho aur official safety guidelines follow karo.",
+        "Charging ke samay phone/device par kapda ya takiya mat dhako. Sirf theek charger aur cable use karo, geeli ya bahut garam jagah par charge mat karo. Bijli kadakne par device ko charging se nikaal do.",
+        "Battery phool jaye, bahut garam ho, badbu ya dhuaan aaye to turant use band karo, charging se nikaalo aur sookhi, na jalne wali sataha par door rakho. Aag lage to khud khatra mat lo, door hato aur 112 par madad bulao.",
+        "Halka sa bhi bijli ka jhatka lage to doctor se check karwao (dil ki dhadkan par asar ho sakta hai). Jale hisse par 10-20 minute saaf thanda paani daalo. Saans ya dhadkan na chal rahi ho to turant CPR do aur 112 bulao."
+      ]
+    }
+  ]
+}
