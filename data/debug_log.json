@@ -1,0 +1,690 @@
+[
+    {
+        "timestamp": "2026-12-09T20:14:17.130322",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:14:30.146080",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:14:40.844018",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:14:40.847503",
+        "level": "WARNING",
+        "feature": "jarvis",
+        "message": "Missing permissions: ['Microphone', 'Internet', 'Phone State', 'Storage', 'Location', 'Install Apps']",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:32:48.324884",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:34:05.685330",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:35:30.297817",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:38:03.020868",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:38:07.071403",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:38:41.523226",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:39:37.151832",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:40:59.590635",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:40:59.599149",
+        "level": "WARNING",
+        "feature": "jarvis",
+        "message": "Jarvis is not running",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:46:00.197191",
+        "level": "ERROR",
+        "feature": "chat_history",
+        "message": "Failed to start new session: 'dict' object has no attribute 'append'",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:46:00.199530",
+        "level": "ERROR",
+        "feature": "chat_history",
+        "message": "Failed to start new session: 'dict' object has no attribute 'append'",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:46:00.231942",
+        "level": "ERROR",
+        "feature": "chat_history",
+        "message": "Failed to add message: 'dict' object has no attribute 'append'",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:46:00.243535",
+        "level": "ERROR",
+        "feature": "chat_history",
+        "message": "Failed to start new session: 'dict' object has no attribute 'append'",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:46:00.268440",
+        "level": "ERROR",
+        "feature": "chat_history",
+        "message": "Failed to add message: 'dict' object has no attribute 'append'",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:47:13.787533",
+        "level": "INFO",
+        "feature": "chat_history",
+        "message": "New chat session started: 20261209_204713",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:52:43.486649",
+        "level": "ERROR",
+        "feature": "split_test",
+        "message": "test error",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:52:43.495284",
+        "level": "INFO",
+        "feature": "t",
+        "message": "hello",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:55:08.940454",
+        "level": "INFO",
+        "feature": "bluetooth_chat",
+        "message": "Bluetooth enabled",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:55:08.944218",
+        "level": "INFO",
+        "feature": "bluetooth_chat",
+        "message": "Found 3 Bluetooth devices",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:55:08.980007",
+        "level": "INFO",
+        "feature": "bluetooth_chat",
+        "message": "Connected to Rahul's Phone (AA:BB:CC:DD:EE:01)",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:55:09.015805",
+        "level": "INFO",
+        "feature": "bluetooth_chat",
+        "message": "Sent message to AA:BB:CC:DD:EE:01: hello split test...",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:55:09.049604",
+        "level": "INFO",
+        "feature": "bluetooth_chat",
+        "message": "Received message from AA:BB:CC:DD:EE:01: hi back...",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:55:09.083714",
+        "level": "INFO",
+        "feature": "bluetooth_chat",
+        "message": "Conference started with 1 devices",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:55:09.109144",
+        "level": "INFO",
+        "feature": "bluetooth_chat",
+        "message": "Sent message to AA:BB:CC:DD:EE:01: sabko hi...",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:57:02.018597",
+        "level": "INFO",
+        "feature": "music_player",
+        "message": "Music folder set: C:\\Users\\aarya\\AppData\\Local\\Temp\\tmp9zy9_ce9 (2 songs)",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:57:02.022641",
+        "level": "INFO",
+        "feature": "music_player",
+        "message": "Playing: song1.mp3",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:57:02.078161",
+        "level": "INFO",
+        "feature": "music_player",
+        "message": "Next song: song2.wav",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T20:57:02.125809",
+        "level": "INFO",
+        "feature": "music_player",
+        "message": "Shuffle mode: ON",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:00:03.825098",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:00:08.525647",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:05.684387",
+        "level": "INFO",
+        "feature": "text_to_speech",
+        "message": "Android TTS initialized (android=False)",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:05.694881",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Audio simulation mode (desktop test)",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:06.087680",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Jarvis started speaking",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:06.201809",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "[Desktop awaaz simulation] Sir, test message",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:06.387038",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Jarvis stopped speaking",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:06.741074",
+        "level": "INFO",
+        "feature": "text_to_speech",
+        "message": "Spoke text: Sir, test message...",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:07.404716",
+        "level": "INFO",
+        "feature": "text_to_speech",
+        "message": "TTS language set to: en-IN",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:07.618066",
+        "level": "ERROR",
+        "feature": "text_to_speech",
+        "message": "Invalid language: bogus-lang",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:07.733658",
+        "level": "ERROR",
+        "feature": "text_to_speech",
+        "message": "Invalid rate: 9.9",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:07.784872",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Jarvis stopped speaking",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:07.896823",
+        "level": "INFO",
+        "feature": "text_to_speech",
+        "message": "TTS stopped",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:07.928822",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Audio simulation mode (desktop test)",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.036339",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "AEC enabled",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.132068",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "AEC enabled",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.219883",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Jarvis started speaking",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.333344",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "[Desktop awaaz simulation] test awaaz",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.463153",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Jarvis stopped speaking",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.518960",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Started listening for voice",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.558835",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Started listening for voice",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.640760",
+        "level": "INFO",
+        "feature": "speech_recognition",
+        "message": "Started listening for voice commands",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.690536",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Stopped listening",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.736557",
+        "level": "INFO",
+        "feature": "speech_recognition",
+        "message": "Stopped listening",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.812463",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Voice input processed",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.913333",
+        "level": "INFO",
+        "feature": "speech_recognition",
+        "message": "Recognized speech: namaste...",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:08.964948",
+        "level": "INFO",
+        "feature": "speech_recognition",
+        "message": "Wake word detected: jarvis",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:09.060104",
+        "level": "INFO",
+        "feature": "wake_word_detector",
+        "message": "Wake loop sirf Android par chalega (desktop test mode)",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:09.147422",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Started listening for voice",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:09.233345",
+        "level": "INFO",
+        "feature": "wake_word_detector",
+        "message": "Wake word detection started",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:09.395033",
+        "level": "INFO",
+        "feature": "wake_word_detector",
+        "message": "Wake word detected: jarvis",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:09.551445",
+        "level": "INFO",
+        "feature": "audio_handler",
+        "message": "Stopped listening",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:09.617313",
+        "level": "INFO",
+        "feature": "wake_word_detector",
+        "message": "Wake word detection stopped",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-09T21:30:09.880637",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:10:52.463011",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:10:52.546791",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis greeting generated",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:10:52.574290",
+        "level": "WARNING",
+        "feature": "jarvis",
+        "message": "Jarvis is not running",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:10:52.606092",
+        "level": "ERROR",
+        "feature": "overlay_manager",
+        "message": "Failed to save overlay config: name 'json' is not defined",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:10:52.630040",
+        "level": "ERROR",
+        "feature": "overlay_manager",
+        "message": "Failed to save overlay config: name 'json' is not defined",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:10:52.661725",
+        "level": "ERROR",
+        "feature": "self_healing",
+        "message": "Failed to record failure: 'dict' object has no attribute 'append'",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:10:52.685416",
+        "level": "ERROR",
+        "feature": "self_healing",
+        "message": "Failed to clear health data: 'FileManager' object has no attribute 'save_health_report'",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:10:56.520159",
+        "level": "INFO",
+        "feature": "pen_drive_backup",
+        "message": "Backup created: backup\\jarvis_backup.zip (145175 bytes)",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:10:56.545820",
+        "level": "INFO",
+        "feature": "pen_drive_backup",
+        "message": "Sharing backup via Bluetooth: backup/jarvis_backup.zip",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:10:56.599543",
+        "level": "INFO",
+        "feature": "auto_updater",
+        "message": "GitHub repo set to: ck5555803-dotcom/jarvis-android",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:12:18.446269",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis initialized successfully",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:12:18.471185",
+        "level": "INFO",
+        "feature": "jarvis",
+        "message": "Jarvis greeting generated",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:12:18.485928",
+        "level": "WARNING",
+        "feature": "jarvis",
+        "message": "Jarvis is not running",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:12:18.512596",
+        "level": "ERROR",
+        "feature": "overlay_manager",
+        "message": "Failed to save overlay config: name 'json' is not defined",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:12:18.538116",
+        "level": "ERROR",
+        "feature": "overlay_manager",
+        "message": "Failed to save overlay config: name 'json' is not defined",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:12:18.567263",
+        "level": "ERROR",
+        "feature": "self_healing",
+        "message": "Failed to record failure: 'dict' object has no attribute 'append'",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:12:18.589986",
+        "level": "ERROR",
+        "feature": "self_healing",
+        "message": "Failed to clear health data: 'FileManager' object has no attribute 'save_health_report'",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:12:18.823183",
+        "level": "INFO",
+        "feature": "pen_drive_backup",
+        "message": "Backup created: backup\\jarvis_backup.zip (145175 bytes)",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:12:18.837355",
+        "level": "INFO",
+        "feature": "pen_drive_backup",
+        "message": "Sharing backup via Bluetooth: backup/jarvis_backup.zip",
+        "reason": "",
+        "user_action": "manual"
+    },
+    {
+        "timestamp": "2026-12-10T16:12:18.876265",
+        "level": "INFO",
+        "feature": "auto_updater",
+        "message": "GitHub repo set to: ck5555803-dotcom/jarvis-android",
+        "reason": "",
+        "user_action": "manual"
+    }
+]

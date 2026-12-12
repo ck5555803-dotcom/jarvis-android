@@ -111,7 +111,7 @@ class DataLimitManager:
         return self.usage_data.get('total_usage_mb', 0)
 
     def get_limit_status(self) -> Dict[str, Any]:
-        """Get current limit status"""
+        """Get current limit status for Jarvis"""
         daily_usage = self.get_daily_usage()
         limit_mb = settings.get('daily_data_limit_mb', 1024)
         used_mb = daily_usage.get('usage_mb', 0)
@@ -129,6 +129,57 @@ class DataLimitManager:
             "limit_exceeded": limit_exceeded,
             "warning_threshold": 80
         }
+
+    def get_kajal_limit_status(self) -> Dict[str, Any]:
+        """Get current limit status for Kajal (separate meter)"""
+        daily_usage = self.get_daily_usage()
+        kajal_usage = daily_usage.get('kajal_usage_mb', 0)
+        limit_mb = settings.get('kajal_daily_limit_mb', 512)
+        remaining_mb = limit_mb - kajal_usage
+        percentage = round((kajal_usage / limit_mb) * 100, 2)
+        limit_exceeded = kajal_usage >= limit_mb
+
+        return {
+            "used_mb": kajal_usage,
+            "limit_mb": limit_mb,
+            "remaining_mb": max(0, remaining_mb),
+            "percentage": percentage,
+            "limit_exceeded": limit_exceeded,
+            "warning_threshold": 80
+        }
+
+    def track_usage(self, feature: str, amount_mb: float, service: str = "jarvis") -> bool:
+        """Track data usage for a specific feature and service"""
+        try:
+            today = self.get_current_date()
+
+            # Initialize daily data if needed
+            if today not in self.usage_data['daily_usage']:
+                self.usage_data['daily_usage'][today] = {
+                    "usage_mb": 0,
+                    "kajal_usage_mb": 0,
+                    "features": {}
+                }
+
+            # Initialize feature usage if needed
+            if feature not in self.usage_data['daily_usage'][today]['features']:
+                self.usage_data['daily_usage'][today]['features'][feature] = 0
+
+            # Update usage based on service
+            if service == "kajal":
+                self.usage_data['daily_usage'][today]['kajal_usage_mb'] += amount_mb
+            else:
+                self.usage_data['daily_usage'][today]['usage_mb'] += amount_mb
+
+            self.usage_data['daily_usage'][today]['features'][feature] += amount_mb
+
+            # Update total usage
+            self.usage_data['total_usage_mb'] += amount_mb
+
+            return self.save_usage_data()
+        except Exception as e:
+            print(f"Error tracking usage: {e}")
+            return False
 
     def should_warn(self) -> bool:
         """Check if warning threshold is reached (80%)"""

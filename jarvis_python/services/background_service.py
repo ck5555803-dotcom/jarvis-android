@@ -3,6 +3,7 @@ Background Service Module
 Handles foreground service and background operations
 """
 
+import json
 import os
 from datetime import datetime
 from typing import Dict, Any, Optional
@@ -41,19 +42,38 @@ class BackgroundService:
             return False
 
     def start(self) -> bool:
-        """Start background service"""
+        """Foreground service shuru karo (Part 5.1: minimise par chalu).
+        Pehle status file 'running' likho, phir Android service jagao —
+        service ka loop isi file ko dekh kar chalta hai."""
         try:
             self.status = "running"
-            return self.save_status(self.status)
+            saved = self.save_status(self.status)
+            if saved:
+                try:
+                    from core.android_bridge import IS_ANDROID, start_bg_service
+                    if IS_ANDROID and not start_bg_service():
+                        logger.error("Android bg service start nahi hua", feature="background_service")
+                except Exception as e:
+                    logger.error(f"BG service bridge fail: {e}", feature="background_service")
+            return saved
         except Exception as e:
             logger.error(f"Failed to start service: {e}", feature="background_service")
             return False
 
     def stop(self) -> bool:
-        """Stop background service"""
+        """Service band karo (Part 5.2/5.3: STOP dabaye ya Recent se swipe —
+        status file 'stopped' hote hi service loop 2 second me ruk jata hai,
+        dobara auto-start NAHI hota, sticky nahi hai)."""
         try:
             self.status = "stopped"
-            return self.save_status(self.status)
+            saved = self.save_status(self.status)
+            try:
+                from core.android_bridge import IS_ANDROID, stop_bg_service
+                if IS_ANDROID:
+                    stop_bg_service()
+            except Exception as e:
+                logger.error(f"BG service stop bridge fail: {e}", feature="background_service")
+            return saved
         except Exception as e:
             logger.error(f"Failed to stop service: {e}", feature="background_service")
             return False

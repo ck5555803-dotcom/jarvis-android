@@ -1,0 +1,10 @@
+[
+    {
+        "timestamp": "2026-12-09T20:52:43.792497",
+        "error": "boom",
+        "traceback": "tb",
+        "feature": "test",
+        "status": "pending",
+        "attempts": 1
+    }
+]

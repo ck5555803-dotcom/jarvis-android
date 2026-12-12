@@ -15,6 +15,7 @@ from config.data_limits import data_limit_manager
 from services.self_healing import self_healing
 from services.background_service import background_service
 from services.overlay_manager import overlay_manager
+from services.chat_history import chat_history_manager
 from models.llm_model import llm_model
 from models.memory import memory_manager
 
@@ -151,15 +152,34 @@ class Jarvis:
                 self.stop()
                 return "Sir, main band ho gaya. Aap mujhe 'Jarvis' bolke wapas wake up kar sakte ho."
 
-            # Check if command is "chat mode"
+            # Check if command is "chat mode" (feature 55)
             if "chat mode" in command.lower():
                 self.chat_mode = True
                 return "Sir, chat mode ON ho gaya. Aap mujhe likh kar baat kar sakte ho."
 
-            # Check if command is "voice mode"
+            # Check if command is "voice mode" (feature 55)
             if "voice mode" in command.lower():
                 self.voice_mode = True
                 return "Sir, voice mode ON ho gaya. Aap mujhe bol kar baat kar sakte ho."
+
+            # Check if command is "chat history analysis" (feature 24)
+            if "chat history analysis" in command.lower() or "chat analysis" in command.lower():
+                analysis = chat_history_manager.analyze_chat_history()
+                return f"Sir, chat analysis: {analysis['total_messages']} messages, {analysis['user_messages']} aapke, {analysis['jarvis_messages']} mere. Sentiment: {analysis['sentiment']}. Common topics: {', '.join([t[0] for t in analysis['common_topics'][:5]]) if analysis['common_topics'] else 'kuch nahi'}"
+
+            # Check if command is "chat history list" or "history list" (feature 24)
+            if "chat history list" in command.lower() or "history list" in command.lower():
+                sessions = chat_history_manager.get_all_sessions()
+                if sessions:
+                    recent = sessions[-5:]
+                    names = [s.get('name', 'Unknown') for s in recent]
+                    return f"Sir, recent chats: {', '.join(names)}. Poori list dekhne ke liye History List button dabayein."
+                return "Sir, abhi koi chat history nahi hai."
+
+            # Check if command is "clear chat history"
+            if "clear chat history" in command.lower() or "clear history" in command.lower():
+                chat_history_manager.clear_current_session()
+                return "Sir, current chat history clear ho gayi."
 
             # Check if command is "minimize"
             if "minimize" in command.lower():
@@ -209,6 +229,45 @@ class Jarvis:
                 self.start()
                 return "Sir, main restart ho gaya."
 
+            # Copy/Paste (feature 25) — Android clipboard, PC par seedha jawab
+            if command.lower().startswith("copy karo"):
+                from core.android_bridge import clipboard_copy
+                text = command.split("karo", 1)[1].strip() if "karo" in command.lower() else ""
+                if clipboard_copy(text):
+                    return f"Sir, copy kar diya: {text[:60]}"
+                return "Sir, copy sirf Android phone par hoga. Abhi main PC test mode me hoon."
+
+            if "paste karo" in command.lower():
+                from core.android_bridge import clipboard_paste
+                text = clipboard_paste()
+                if text is None:
+                    return "Sir, paste sirf Android phone par hoga. Abhi main PC test mode me hoon."
+                return f"Sir, clipboard me ye hai: {text[:150]}"
+
+            # Torch (feature 35: phone chalao)
+            if "torch on" in command.lower():
+                from core.android_bridge import torch
+                return "Sir, torch on kar diya." if torch(True) else "Sir, torch sirf Android phone par chalega. Abhi main PC test mode me hoon."
+
+            if "torch off" in command.lower():
+                from core.android_bridge import torch
+                return "Sir, torch band kar diya." if torch(False) else "Sir, torch sirf Android phone par chalega. Abhi main PC test mode me hoon."
+
+            # Volume (feature 35)
+            if "volume badhao" in command.lower() or "volume up" in command.lower():
+                from core.android_bridge import adjust_volume
+                level = adjust_volume(1)
+                if level is None:
+                    return "Sir, volume sirf Android phone par badlega. Abhi main PC test mode me hoon."
+                return f"Sir, volume badha diya. Ab level {level} hai."
+
+            if "volume kam karo" in command.lower() or "volume down" in command.lower():
+                from core.android_bridge import adjust_volume
+                level = adjust_volume(-1)
+                if level is None:
+                    return "Sir, volume sirf Android phone par badlega. Abhi main PC test mode me hoon."
+                return f"Sir, volume kam kar diya. Ab level {level} hai."
+
             # Default response
             return "Sir, main isse abhi samajh nahi pa raha. Please mujhe batayein kya karna hai."
 
@@ -228,6 +287,26 @@ class Jarvis:
             "version": self.version,
             "name": self.name
         }
+
+    def get_health_report(self) -> Dict[str, Any]:
+        """Self-healing health report (Doctor page / CLI)"""
+        return self_healing.generate_health_report()
+
+    def self_heal(self) -> Dict[str, Any]:
+        """Run auto-fix on all features"""
+        return self_healing.auto_fix()
+
+    def get_data_limit_status(self) -> Dict[str, Any]:
+        """Today's data usage vs limit"""
+        return data_limit_manager.get_limit_status()
+
+    def get_memory_status(self) -> Dict[str, Any]:
+        """Memory file summary"""
+        return memory_manager.get_memory_summary()
+
+    def get_pending_features(self) -> List[Dict[str, Any]]:
+        """Features skipped under the 3-fail rule"""
+        return self_healing.load_failed_features()
 
 
 # Global Jarvis instance

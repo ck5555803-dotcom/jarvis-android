@@ -1,0 +1,12 @@
+{
+    "daily_usage": {
+        "2026-12-10": {
+            "usage_mb": 2250,
+            "features": {
+                "test": 2250
+            }
+        }
+    },
+    "total_usage_mb": 2250,
+    "features_usage": {}
+}

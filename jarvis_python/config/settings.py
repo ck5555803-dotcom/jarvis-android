@@ -23,7 +23,8 @@ class Settings:
             "chat_mode": "on",
             "auto_response": True,
             "data_limit_enabled": True,
-            "daily_data_limit_mb": 1024,  # 1GB default
+            "daily_data_limit_mb": 1024,  # 1GB default for Jarvis
+            "kajal_daily_limit_mb": 512,  # 512MB default for Kajal
             "current_data_used_mb": 0,
             "last_data_reset_date": date.today().isoformat(),
             "data_saver_mode": False,

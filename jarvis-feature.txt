@@ -2,8 +2,8 @@
 >
 > ### STRICT RULES & SETUP - SIRF PYTHON:
 > 1. jha tak ho ske kosis karna sirf python use karne ka 
-> 2. Inbuilt Guide File: Is folder me guide.json naam ki file rakhi hai, use is project me inbuilt (Guard File) karna hai.
-> 3. Hardware & Model Choice (5 GB RAM Target): Target device realme NARZO 90x 5G hai. Tumhe 5 GB usable RAM assume karni hai aur uske hisab se best 3B–4B parameter 4-bit quantized GGUF model (∼2.2 GB, jaise Qwen2.5-3B-Instruct ya Llama-3.2-3B-Instruct) choose karna hai. App ko lightweight rakhne ke liye guide.json + llama.cpp / model ko alag external master folder me load karna hai, taaki "1-folder/file backup & Bluetooth/Pen-Drive share" feature smoothly kaam kare.
+> 2. Inbuilt Guides File: Is folder me guides.json naam ki file rakhi hai, use is project me inbuilt (Guard File) karna hai.
+> 3. Hardware & Model Choice (5 GB RAM Target): Target device realme NARZO 90x 5G hai. Tumhe 5 GB usable RAM assume karni hai aur uske hisab se best 3B–4B parameter 4-bit quantized GGUF model (∼2.2 GB, jaise Qwen2.5-3B-Instruct ya Llama-3.2-3B-Instruct) choose karna hai. App ko lightweight rakhne ke liye guides.json + llama.cpp / model ko alag external master folder me load karna hai, taaki "1-folder/file backup & Bluetooth/Pen-Drive share" feature smoothly kaam kare.
 > 4. Audio & Acoustic Echo Cancellation (AEC): AI jab khud speaker par bol raha ho, to apne hi speaker output ko ya aas-paas ke background noise ko voice input me na le. Android AcousticEchoCanceler, NoiseSuppressor, aur smart Barge-In detection Python se implement karo.
 > 5. Step-by-Step Execution: Ek saath saara code mat likhna. Pehle project architecture aur Phase 1 banao, mujhse confirmation lo, fir agle phases par jao. Terminal commands chalane se pehle permission zaroor lena.
 > 6. Pre-APK 8-Way Testing & Detailed Summary: Jab poora project ban jaye, to .apk compile karne se pehle AI ko 8 alag-alag tarikon se test karna. Testing ke baad ek Test Result Report aur poore chat ka ek Detailed Transfer Summary (jisme test results aur file structure inbuilt ho) banana, taaki main use next chat me transfer kar sakun.
@@ -21,7 +21,7 @@
 > - 10. Galat Jaankari Na De: Pakka na ho to galat na bole
 > - 11. Memory File Mere Haath Me: Memory file seedha mere control me ho
 > - 12. Apna Tez Program: Apna fast program, Android ke liye - sirf Python me
-> - 13. Offline Brain + External Knowledge: 5 GB RAM ke hisab se best 3B-4B quantized model ho, aur jaankari bahar (guide.json + folders) se judi ho
+> - 13. Offline Brain + External Knowledge: 5 GB RAM ke hisab se best 3B-4B quantized model ho, aur jaankari bahar (Guides.json + folders) se judi ho
 > - 14. PC Sirf Banane Ke Liye, Chalega Sirf Android Par: Banega PC par (Sirf Python + Kivy + Buildozer se), par chalega sirf Android APK par. Koi Windows EXE nahi banana hai
 > - 15. Background Me Web Search: Background me web search kare
 > - 16. Internet Khud ON/OFF: Internet khud ON/OFF kar sake
@@ -40,8 +40,16 @@
 > - 29. Android Ke Liye APK: Click se chalu ho, aur APK file Bluetooth se dusre Android device pe share ho paye
 > - 30. Screen Band Par Bhi Kaam Kare: Screen band ya jeb me hone par bhi background me kaam kare
 > - 31. Surakshit "Jarvis Hatao": Jarvis pura ek hi folder me rahe, wo folder delete hote hi pura Jarvis aur uska data delete ho jaye. Delete hone se pehle bataye kaun-kaun si files delete hongi, taaki zaruri info bacha saku
-> - 32. Survival Guide Aur Ghabrahat Mode: Survival guide aur panic mode ho
-> - 33. Offline GPS Aur Naksha: Offline GPS, zarurat bhar ke tukde hi khule
+> - 32. Survival Guides Aur Ghabrahat Mode: Survival guides aur panic mode ho
+> - 33. Offline GPS Aur Naksha: Offline GPS, zarurat bhar ke tukde hi khule,OpenStreetMap / MapLibre use karo. Ek 'Offline Map Download' wala page banao.
+
+ 1. Us page pe India ke saare rajya ki list ho, checkbox ke saath. Main ek saath multiple rajya chun saku, jaise Jharkhand + Bihar + West Bengal. Koi ek fixed area mat rakhna.
+
+ 2. Rajya chunne ke baad pehle bataye kitne MB ka hoga, fir Download ka button ho.
+
+ 3. Download hone ke baad ek alag 'Downloaded Maps' wali list bane. Usme dikhe kaun-kaun sa rajya download ho gaya hai, kitne MB ka hai, aur usko delete karne ka button bhi ho.
+
+ 4. Usi list se hi navigation start ho. Har downloaded rajya ke saamne 2 button ho - Ek 'Voice Mode me Navigation' aur Ek 'Chat Mode me Navigation'. Jis pe click karun, usi mode me navigation start ho jaye, bina internet ke, usi downloaded map pe
 > - 34. Offline Turn-By-Turn Navigation: Awaaz se rasta bataye, bina internet ke
 > - 35. Phone Chalana, Par Delete Ki Permission Bilkul Nahi: Phone chalaye, par kuch delete na kare bina permission ke
 > - 36. Voice Command Par Awaaz Badalna: Ladka / Ladki ki awaaz badal sake
@@ -57,7 +65,7 @@
 > - 46. Doomsday Mode: Offline, kam bijli, printable backup
 > - 47. GPS Ke Bina Rasta: Stars aadi se rasta bataye
 > - 48. Device Safety Advisor: Kabhi-kabhi radiation ya kisi dusre kaaran se device ko electric shock lag sakta hai, usse bachne ke liye bataye
-> - 49. Guard File Mere Haath Me: Guard file (guide.json) jisme saari jaankari pehle se bhari hogi, wo mere haath me hogi. Is AI ke interface par us tak jaane ka rasta ho, par us file me code word ka lock laga ho. Guide me kisi bhi tarah ka update karna ho to code word chahiye. Wo code word sirf ek hi baar set ho. Aur us guard wali file ko main apne mobile par easily access kar paun
+> - 49. Guard File Mere Haath Me: Guard file (guides.json) jisme saari jaankari pehle se bhari hogi, wo mere haath me hogi. Is AI ke interface par us tak jaane ka rasta ho, par us file me code word ka lock laga ho. Guides me kisi bhi tarah ka update karna ho to code word chahiye. Wo code word sirf ek hi baar set ho. Aur us guard wali file ko main apne mobile par easily access kar paun
 > - 50. Ek Problem Ke Kai Answers: Har information me option ho, agar ek jawab us time possible na ho to dusra backup answer bataye, wo bhi na chale to teesra bataye. Ek problem ke jitne answers ho utna best
 > - 51. Bluetooth Based Chat: Us time saare towers destroy ho chuke honge, is AI me ek dusra UI ho, jisme log ek dusre se chat kar paye. Jitne device ka Bluetooth ON ho uska naam show ho, kisi device pe click karte hi connect ho jaye aur chatting ho paye. Conference feature ho to aur best
 > - 52. Bluetooth Earphone Se Baat: Bluetooth earphone / earbuds se baat ho, agar na ho to mobile ka speaker aur mic use kare
@@ -71,9 +79,9 @@
 > - 60. Humorous Response + Noise Cancellation: Humorous jawab de. Noise cancellation ho, speaker echo ignore kare, meri awaaz pehchane aur baat-baat pe "Sir" bole jaise real Jarvis bolta hai film me, aur agar AI kuch bol raha hai aur beech me main kuch bolu to bolna band karke meri baat sune, real Jarvis jaisa
 > - ak debugging wala page app me , jisme craches, ANRs error massages logcat output if errors e.t.c sab ho aur use usb debug se access kiya ja ske.
 >
-> Important Note: Ye AI Jarvis jaisa mera assistant hone ke sath isme aisi infos ho jo us time kaam aaye jab insaan ki banayi saari technologies aur infrastructure destroy ho jayegi aur survive karna almost impossible ho jayega. Tab ye guide karega. Isme sab tarah ke survival tricks ho.
+> Important Note: Ye AI Jarvis jaisa mera assistant hone ke sath isme aisi infos ho jo us time kaam aaye jab insaan ki banayi saari technologies aur infrastructure destroy ho jayegi aur survive karna almost impossible ho jayega. Tab ye guides karega. Isme sab tarah ke survival tricks ho.
 >
-> @guide.json ko padho aur sabse pehle mujhe apna Step-by-Step Implementation Plan (Sirf Python me) dikhao aur Phase 1 shuru karo. Files ko chhote- chhote odules me bnao(har ile 300 line se kam).
+> @guides.json ko padho aur sabse pehle mujhe apna Step-by-Step Implementation Plan (Sirf Python me) dikhao aur Phase 1 shuru karo. Files ko chhote- chhote odules me bnao(har ile 300 line se kam).
 >
 > Testing ke liye tum mere Windows ke mic aur speaker use kar sakte ho.
 
@@ -160,7 +168,7 @@ Koi bhi paid AI use mat karna.
 4. Step-By-Step Follow: Jarvis us suggestion ko ek-ek step karke follow kare. Har step ke baad check kare - "Ye step kaam kiya ya nahi?" - aur usko file me tick kare.
 5. Multiple Fallback: Agar pehle AI ka suggestion kaam na kare, to Jarvis dusre AI ke paas jaye. Dusra na kare to teesre ke paas jaye. Aise hi jab tak problem solve na ho, ya saare free AI khatam na ho jayein, tab tak try karta rahe.
 6. Data Limit Ka Dhyan: AI Helpline use karte waqt Data Limit Manager ka dhyan rakho. Agar data 80% se zyada khatam ho gaya hai to pehle user se pucho - "AI Helpline use karne me data lagega, karun?"
-7. Privacy Guard: AI Helpline ko sirf error ka text aur feature ka naam bheja jayega. User ki chat, photo, file, naam, number, location, memory ya guide.json ka data kabhi nahi bheja jayega. Bhejne se pehle bhejne wala text user ko dikhao aur permission lo. Bheje gaye text me se private cheezein pehle hata do.
+7. Privacy Guard: AI Helpline ko sirf error ka text aur feature ka naam bheja jayega. User ki chat, photo, file, naam, number, location, memory ya guides.json ka data kabhi nahi bheja jayega. Bhejne se pehle bhejne wala text user ko dikhao aur permission lo. Bheje gaye text me se private cheezein pehle hata do.
 
 PART 8 - AI HELPLINE AUTO-DELETE RULE - SPACE BACHAO:
 Suggestion file ko bada mat hone do, hamesha khaali rakho.

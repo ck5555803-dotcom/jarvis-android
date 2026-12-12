@@ -1,22 +1,32 @@
 """
 Jarvis Android AI Assistant - Main Entry Point
+
+Android (APK): Kivy app launch hoti hai.
+Desktop test: default Kivy window; terminal menu ke liye `--cli` flag.
 """
 
-import sys
 import os
-from jarvis_python.core.jarvis import jarvis
-from jarvis_python.utils.logger import logger
-from jarvis_python.utils.permissions import permission_handler
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+try:
+    sys.stdout.reconfigure(encoding="utf-8")
+except Exception:
+    pass
 
 
-def main():
-    """Main function"""
+def cli_main():
+    """Terminal menu (desktop testing / --cli)"""
+    from core.jarvis import jarvis
+    from utils.logger import logger
+    from utils.permissions import permission_handler
+
     print("=" * 60)
-    print("JARVIS - Android AI Assistant")
+    print("JARVIS - Android AI Assistant (CLI mode)")
     print("=" * 60)
     print()
 
-    # Initialize Jarvis
     print("Initializing Jarvis...")
     if not jarvis.initialize():
         print("❌ Failed to initialize Jarvis")
@@ -25,7 +35,6 @@ def main():
     print("✅ Jarvis initialized successfully")
     print()
 
-    # Check permissions
     print("Checking permissions...")
     missing = permission_handler.get_missing_permissions_simple()
 
@@ -35,15 +44,12 @@ def main():
         for perm in permission_handler.required_permissions:
             status = "✅" if permission_handler.check_permission(perm) else "❌"
             print(f"{status} {perm}")
-
         print("\nPermissions dena jaruri hai.")
-        print("Jarvis ko 'Start' karne se pehle permissions request karein.")
     else:
         print("✅ All required permissions granted")
 
     print()
 
-    # Main menu
     while True:
         print("=" * 60)
         print("JARVIS MENU")
@@ -62,18 +68,14 @@ def main():
         print()
 
         choice = input("Enter your choice: ").strip()
-
         print()
 
         if choice == "1":
             print("Starting Jarvis...")
             if jarvis.start():
                 print("✅ Jarvis started successfully")
-                print("\nJarvis is now running in background.")
-                print("Use 'Jarvis Kholu' to open Jarvis.")
             else:
                 print("❌ Failed to start Jarvis")
-                print("\nPlease check permissions and try again.")
 
         elif choice == "2":
             print("Stopping Jarvis...")
@@ -107,16 +109,6 @@ def main():
             print(f"Total Features: {health['total_features']}")
             print("-" * 40)
 
-            if health['failed_count'] > 0:
-                print("\nFailed Features:")
-                for feat in health['categories']['failed'][:5]:
-                    print(f"  - {feat['feature']} (Attempts: {feat['attempts']})")
-
-            if health['skipped_count'] > 0:
-                print("\nSkipped Features (3-fail rule):")
-                for feat in health['categories']['skipped'][:5]:
-                    print(f"  - {feat['feature']} ({feat['permanent_reason']})")
-
         elif choice == "5":
             print("\nRunning self-heal...")
             fix = jarvis.self_heal()
@@ -134,7 +126,6 @@ def main():
             print(f"Limit: {limit_status['limit_mb']}MB")
             print(f"Remaining: {limit_status['remaining_mb']}MB")
             print(f"Percentage: {limit_status['percentage']}%")
-            print(f"Status: {'⚠️  Warning (80% used)' if limit_status['percentage'] >= 80 else '✅ OK'}")
             print("-" * 40)
 
         elif choice == "7":
@@ -176,12 +167,28 @@ def main():
         input("Press Enter to continue...")
 
 
+def main():
+    """Entry point: Android/desktop par Kivy app, --cli par terminal menu"""
+    if "--cli" in sys.argv:
+        return cli_main()
+
+    try:
+        from ui.kivy_app import JarvisApp
+        JarvisApp().run()
+        return 0
+    except Exception as e:
+        print(f"Kivy UI start nahi hui: {e}")
+        if sys.stdin.isatty():
+            print("CLI mode me ja raha hoon...")
+            return cli_main()
+        raise
+
+
 if __name__ == "__main__":
     try:
         sys.exit(main())
     except KeyboardInterrupt:
         print("\n\nInterrupted by user. Stopping Jarvis...")
-        jarvis.stop()
         sys.exit(0)
     except Exception as e:
         print(f"\n❌ Error: {e}")

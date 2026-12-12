@@ -1,0 +1,175 @@
+{
+  "test_date": "2026-12-10T16:12:18.901832",
+  "platform": "Windows (desktop testing per features.txt)",
+  "total": 33,
+  "passed": 33,
+  "failed": 0,
+  "overall": "ALL TESTS PASSED",
+  "results": [
+    {
+      "test": "Jarvis initialize",
+      "passed": true,
+      "detail": "init=True"
+    },
+    {
+      "test": "Greeting contains 'Initialising Jarvis'",
+      "passed": true,
+      "detail": "greeting=Initialising Jarvis. Sir, main aapka AI assistant ban gaya. Aap mujhe 'Jarvis' b..."
+    },
+    {
+      "test": "App does not crash on launch",
+      "passed": true,
+      "detail": "No exception during init"
+    },
+    {
+      "test": "Wake-word 'jarvis' response",
+      "passed": true,
+      "detail": "response=Sir, main aapki service me hoon. Kya main aapko help kar sak..."
+    },
+    {
+      "test": "Chat mode command",
+      "passed": true,
+      "detail": "response=Sir, chat mode ON ho gaya. Aap mujhe likh kar baat kar sakte..."
+    },
+    {
+      "test": "Unknown command honest response",
+      "passed": true,
+      "detail": "response=Sir, main isse abhi samajh nahi pa raha. Please mujhe bataye..."
+    },
+    {
+      "test": "Stop command 'band ho jao'",
+      "passed": true,
+      "detail": "response=Sir, main band ho gaya. Aap mujhe 'Jarvis' bolke wapas wake ..."
+    },
+    {
+      "test": "Background service start (minimize)",
+      "passed": true,
+      "detail": "started=True"
+    },
+    {
+      "test": "Service running after start",
+      "passed": true,
+      "detail": "status=running"
+    },
+    {
+      "test": "Background service stop (swipe-up)",
+      "passed": true,
+      "detail": "stopped=True"
+    },
+    {
+      "test": "Service not running after stop",
+      "passed": true,
+      "detail": "status=stopped"
+    },
+    {
+      "test": "No auto-restart after stop",
+      "passed": true,
+      "detail": "Service stays stopped"
+    },
+    {
+      "test": "Overlay enabled",
+      "passed": true,
+      "detail": "enabled=True"
+    },
+    {
+      "test": "Overlay color is yellow",
+      "passed": true,
+      "detail": "color=yellow"
+    },
+    {
+      "test": "Overlay draggable",
+      "passed": true,
+      "detail": "draggable=True in config"
+    },
+    {
+      "test": "Overlay is Siri-like",
+      "passed": true,
+      "detail": "style=Siri-like"
+    },
+    {
+      "test": "Data limit default 1GB",
+      "passed": true,
+      "detail": "limit=1024MB"
+    },
+    {
+      "test": "Data limit warning threshold 80%",
+      "passed": true,
+      "detail": "threshold=80"
+    },
+    {
+      "test": "Warning at 80%",
+      "passed": true,
+      "detail": "pct=190.43%"
+    },
+    {
+      "test": "Block at 100%",
+      "passed": true,
+      "detail": "pct=219.73%"
+    },
+    {
+      "test": "Kajal separate data meter",
+      "passed": true,
+      "detail": "kajal_limit=512MB"
+    },
+    {
+      "test": "Daily reset function works",
+      "passed": true,
+      "detail": "reset_daily called without error"
+    },
+    {
+      "test": "Record failure",
+      "passed": true,
+      "detail": "failure recorded"
+    },
+    {
+      "test": "Health report generated",
+      "passed": true,
+      "detail": "total=0"
+    },
+    {
+      "test": "Health report has categories",
+      "passed": true,
+      "detail": "categories present"
+    },
+    {
+      "test": "Auto-fix runs",
+      "passed": true,
+      "detail": "summary=Applied 0 fixes, 0 failed"
+    },
+    {
+      "test": "Backup created",
+      "passed": true,
+      "detail": "path=backup\\jarvis_backup.zip"
+    },
+    {
+      "test": "Backup info available",
+      "passed": true,
+      "detail": "exists=True"
+    },
+    {
+      "test": "Bluetooth share",
+      "passed": true,
+      "detail": "shared_via=Bluetooth"
+    },
+    {
+      "test": "GitHub repo set",
+      "passed": true,
+      "detail": "repo=ck5555803-dotcom/jarvis-android"
+    },
+    {
+      "test": "Update check does not crash",
+      "passed": true,
+      "detail": "result keys=['update_available', 'error', 'current_version']"
+    },
+    {
+      "test": "CLI module imports",
+      "passed": true,
+      "detail": "cli_main and main available"
+    },
+    {
+      "test": "--cli flag handling",
+      "passed": true,
+      "detail": "flag recognized"
+    }
+  ]
+}
