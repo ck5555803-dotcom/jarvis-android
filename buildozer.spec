@@ -37,6 +37,9 @@ android.api = 33
 # (int) Android SDK version to use
 android.sdk = 33
 
+# (str) Android build tools version to use
+android.build_tools_version = 33.0.2
+
 # (str) Android entry point
 android.entrypoint = org.kivy.android.PythonActivity
 
