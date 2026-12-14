@@ -32,6 +32,7 @@ jobs:
           sdkmanager "platforms;android-33" "build-tools;33.0.2" "platform-tools"
       - name: Symlink SDK for buildozer
         run: |
+          mkdir -p $HOME/.buildozer/android/platform
           ln -sfn $HOME/Android/Sdk $HOME/.buildozer/android/platform/android-sdk
           export ANDROID_SDK_ROOT=$HOME/Android/Sdk
       - name: Clean Buildozer cache
