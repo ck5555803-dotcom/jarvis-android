@@ -30,10 +30,13 @@ jobs:
           # Accept licenses and install platform tools and build tools
           yes | sdkmanager --licenses
           sdkmanager "platforms;android-33" "build-tools;33.0.2" "platform-tools"
-      - name: Symlink SDK for buildozer
+      - name: Set up SDK for buildozer (create expected tools/ structure)
         run: |
           mkdir -p $HOME/.buildozer/android/platform
           ln -sfn $HOME/Android/Sdk $HOME/.buildozer/android/platform/android-sdk
+          # Create tools/bin symlink so buildozer finds sdkmanager
+          mkdir -p $HOME/.buildozer/android/platform/android-sdk/tools
+          ln -sfn $HOME/Android/Sdk/cmdline-tools/latest/bin $HOME/.buildozer/android/platform/android-sdk/tools/bin
           export ANDROID_SDK_ROOT=$HOME/Android/Sdk
       - name: Clean Buildozer cache
         run: rm -rf .buildozer bin
