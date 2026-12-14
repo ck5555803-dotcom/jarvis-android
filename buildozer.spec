@@ -89,8 +89,8 @@ android.gradle_dependencies = androidx.appcompat:appcompat:1.4.0
 # (str) Python for Android (p4a) branch - pin to stable for GitHub Actions
 p4a.branch = master
 
-# (str) Python for Android (p4a) commit - pinned to stable for GitHub Actions (2023-12-01, before 38.0.0rc1 issues)
-p4a.commit = 8f1a6b8f3c3c3f3f3f3f3f3f3f3f3f3f3f3f3f3f
+# (str) Python for Android (p4a) commit - pinned to stable for GitHub Actions (2023.07.02 tag, before 38.0.0rc1 issues)
+p4a.commit = 2023.07.02
 
 # (str) Python for Android (p4a) source directory
 #p4a.source_dir =
