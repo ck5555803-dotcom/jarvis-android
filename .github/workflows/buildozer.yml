@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 jobs:
-build-debug:
+  build-debug:
     name: Build Debug APK
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
@@ -20,12 +20,21 @@ build-debug:
         run: |
           pip install -U buildozer cython
           sudo apt-get update
-          sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev
-          # Install Android SDK tools and build tools for API 33
-          yes | sdkmanager "platforms;android-33" "build-tools;33.0.2" 2>/dev/null
-          # Symlink Buildozer's SDK directory to system SDK so it uses the right build tools
-          ln -sfn $HOME/Android/Sdk $HOME/.buildozer/android/platform/android-sdk
-          export ANDROID_SDK_ROOT=$HOME/Android/Sdk
+          sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo6 cmake libffi-dev libssl-dev
+      - name: Install Android SDK
+        run: |
+          # Use the pre-installed Android SDK on GitHub Actions runners
+          export ANDROID_SDK_ROOT=/usr/local/lib/android/sdk
+          export ANDROID_HOME=/usr/local/lib/android/sdk
+          # Install required SDK components
+          yes | $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --licenses
+          $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager "platforms;android-33" "build-tools;33.0.2" "platform-tools"
+          # Create tools/bin symlink so buildozer finds sdkmanager (expects old structure)
+          mkdir -p $ANDROID_SDK_ROOT/tools/bin
+          ln -sfn $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager $ANDROID_SDK_ROOT/tools/bin/sdkmanager
+          # Symlink for buildozer
+          mkdir -p $HOME/.buildozer/android/platform
+          ln -sfn $ANDROID_SDK_ROOT $HOME/.buildozer/android/platform/android-sdk
       - name: Clean Buildozer cache
         run: rm -rf .buildozer bin
       - name: Build debug APK
@@ -36,7 +45,7 @@ build-debug:
           name: debug-apk
           path: bin/*.apk
 
-build-release:
+  build-release:
     name: Build Release APK
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
@@ -50,12 +59,21 @@ build-release:
         run: |
           pip install -U buildozer cython
           sudo apt-get update
-          sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev
-          # Install Android SDK tools and build tools for API 33
-          yes | sdkmanager "platforms;android-33" "build-tools;33.0.2" 2>/dev/null
-          # Symlink Buildozer's SDK directory to system SDK so it uses the right build tools
-          ln -sfn $HOME/Android/Sdk $HOME/.buildozer/android/platform/android-sdk
-          export ANDROID_SDK_ROOT=$HOME/Android/Sdk
+          sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo6 cmake libffi-dev libssl-dev
+      - name: Install Android SDK
+        run: |
+          # Use the pre-installed Android SDK on GitHub Actions runners
+          export ANDROID_SDK_ROOT=/usr/local/lib/android/sdk
+          export ANDROID_HOME=/usr/local/lib/android/sdk
+          # Install required SDK components
+          yes | $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --licenses
+          $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager "platforms;android-33" "build-tools;33.0.2" "platform-tools"
+          # Create tools/bin symlink so buildozer finds sdkmanager (expects old structure)
+          mkdir -p $ANDROID_SDK_ROOT/tools/bin
+          ln -sfn $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager $ANDROID_SDK_ROOT/tools/bin/sdkmanager
+          # Symlink for buildozer
+          mkdir -p $HOME/.buildozer/android/platform
+          ln -sfn $ANDROID_SDK_ROOT $HOME/.buildozer/android/platform/android-sdk
       - name: Clean Buildozer cache
         run: rm -rf .buildozer bin
       - name: Decode keystore
