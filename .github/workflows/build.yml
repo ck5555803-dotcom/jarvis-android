@@ -16,7 +16,7 @@ jobs:
         run: |
           pip install -U buildozer cython
           sudo apt-get update
-          sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev
+          sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo6 cmake libffi-dev libssl-dev
           # Install Android SDK tools and build tools for API 33
           yes | sdkmanager "platforms;android-33" "build-tools;33.0.2" 2>/dev/null
           # Symlink Buildozer's SDK directory to system SDK so it uses the right build tools
