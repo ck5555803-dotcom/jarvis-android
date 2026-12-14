@@ -65,7 +65,7 @@ class AIHelplineReal:
             logger.error(f"{self.AGENTS[agent_idx]['name']} request failed: {e}", feature="ai_helpline_real")
             return None
 
-def query(self, error_text: str, feature_name: str) -> Dict[str, Any]:
+    def query(self, error_text: str, feature_name: str) -> Dict[str, Any]:
         """
         Query AI agents for a helpline suggestion with 3-tier fallback.
         Privacy-first: only error text + feature name sent.

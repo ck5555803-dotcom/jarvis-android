@@ -28,17 +28,20 @@ version.filename = %(source.dir)s/__init__.py
 # (list) Application requirements
 requirements = python3,kivy,jnius,android,requests
 
+orientation = portrait
+fullscreen = 0
+
 # (str) Android NDK version to use
 #android.ndk = 23.2.8568313
 
 # (str) Android API target
-android.api = 33
+android.api = 34
 
-# (int) Android SDK version to use
-android.sdk = 33
+# (str) Android build tools version
+android.build_tools = 34.0.0
 
-# (str) Android build tools version to use
-android.build_tools_version = 33.0.2
+# (int) Target Android API
+android.target_sdk = 34
 
 # (str) Android entry point
 android.entrypoint = org.kivy.android.PythonActivity
@@ -56,9 +59,6 @@ services = JarvisBg:services/jarvis_bg_service.py:foreground
 # (list) Java sources (com.jarvis.ai.JarvisTTS / JarvisSpeech helpers)
 android.add_src = src/java
 
-# (int) Target Android API
-android.target_sdk = 33
-
 # (str) Android min API
 android.minapi = 21
 
@@ -74,23 +74,8 @@ android.copy_assets = 1
 # (int) Android version code
 android.version_code = 1
 
-# (str) Android release keystore file
-android.keystore = jarvis-release.jks
-
-# (str) Android release keystore alias
-android.keystore.alias = jarvis
-
-# (str) Android release keystore password
-android.keystore.password = jarvis2026
-
 # (list) Gradle dependencies to include
 android.gradle_dependencies = androidx.appcompat:appcompat:1.4.0
-
-# (str) Python for Android (p4a) branch - pin to stable for GitHub Actions
-p4a.branch = master
-
-# (str) Python for Android (p4a) commit - pinned to stable for GitHub Actions
-p4a.commit = HEAD
 
 # (str) Python for Android (p4a) source directory
 #p4a.source_dir =
@@ -106,9 +91,6 @@ p4a.commit = HEAD
 
 # (str) Python for Android (p4a) bootstrap
 p4a.bootstrap = sdl2
-
-# (str) Python for Android (p4a) build tools version
-p4a.build_tools_version = 33.0.2
 
 # (int) Port number to use
 #port = 8000
@@ -144,8 +126,8 @@ jobs = 1
 
 [android]
 
-# (str) Android archs to build for
-archs = armeabi-v7a, arm64-v8a
+# (str) Android archs to build for - sirf arm64 (target phone arm64-v8a, halka APK)
+archs = arm64-v8a
 
 [ios]
 
