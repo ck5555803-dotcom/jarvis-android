@@ -17,27 +17,17 @@ jobs:
           pip install -U buildozer cython
           sudo apt-get update
           sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo6 cmake libffi-dev libssl-dev
-      - name: Install Android SDK
+      - name: Set up pre-installed Android SDK for buildozer
         run: |
-          # Download and install Android SDK command line tools
-          mkdir -p $HOME/Android/Sdk/cmdline-tools
-          cd $HOME/Android/Sdk/cmdline-tools
-          wget -q https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
-          unzip -q commandlinetools-linux-11076708_latest.zip
-          mv cmdline-tools latest
-          export ANDROID_SDK_ROOT=$HOME/Android/Sdk
-          export PATH=$PATH:$ANDROID_SDK_ROOT/cmdline-tools/latest/bin:$ANDROID_SDK_ROOT/platform-tools
-          # Accept licenses and install platform tools and build tools
-          yes | sdkmanager --licenses
-          sdkmanager "platforms;android-33" "build-tools;33.0.2" "platform-tools"
-      - name: Set up SDK for buildozer (create expected tools/ structure)
-        run: |
+          # Use the pre-installed Android SDK on GitHub Actions runners
+          export ANDROID_SDK_ROOT=/usr/local/lib/android/sdk
+          export ANDROID_HOME=/usr/local/lib/android/sdk
+          # Install required SDK components
+          yes | $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --licenses
+          $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager "platforms;android-33" "build-tools;33.0.2" "platform-tools"
+          # Symlink for buildozer
           mkdir -p $HOME/.buildozer/android/platform
-          ln -sfn $HOME/Android/Sdk $HOME/.buildozer/android/platform/android-sdk
-          # Create tools/bin symlink so buildozer finds sdkmanager
-          mkdir -p $HOME/.buildozer/android/platform/android-sdk/tools
-          ln -sfn $HOME/Android/Sdk/cmdline-tools/latest/bin $HOME/.buildozer/android/platform/android-sdk/tools/bin
-          export ANDROID_SDK_ROOT=$HOME/Android/Sdk
+          ln -sfn $ANDROID_SDK_ROOT $HOME/.buildozer/android/platform/android-sdk
       - name: Clean Buildozer cache
         run: rm -rf .buildozer bin
       - name: Build debug APK
