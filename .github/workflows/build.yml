@@ -17,9 +17,21 @@ jobs:
           pip install -U buildozer cython
           sudo apt-get update
           sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo6 cmake libffi-dev libssl-dev
-          # Install Android SDK tools and build tools for API 33
-          yes | sdkmanager "platforms;android-33" "build-tools;33.0.2" 2>/dev/null
-          # Symlink Buildozer's SDK directory to system SDK so it uses the right build tools
+      - name: Install Android SDK
+        run: |
+          # Download and install Android SDK command line tools
+          mkdir -p $HOME/Android/Sdk/cmdline-tools
+          cd $HOME/Android/Sdk/cmdline-tools
+          wget -q https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+          unzip -q commandlinetools-linux-11076708_latest.zip
+          mv cmdline-tools latest
+          export ANDROID_SDK_ROOT=$HOME/Android/Sdk
+          export PATH=$PATH:$ANDROID_SDK_ROOT/cmdline-tools/latest/bin:$ANDROID_SDK_ROOT/platform-tools
+          # Accept licenses and install platform tools and build tools
+          yes | sdkmanager --licenses
+          sdkmanager "platforms;android-33" "build-tools;33.0.2" "platform-tools"
+      - name: Symlink SDK for buildozer
+        run: |
           ln -sfn $HOME/Android/Sdk $HOME/.buildozer/android/platform/android-sdk
           export ANDROID_SDK_ROOT=$HOME/Android/Sdk
       - name: Clean Buildozer cache
