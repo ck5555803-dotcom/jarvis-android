@@ -30,6 +30,7 @@ requirements = python3,kivy,jnius,android,requests
 
 orientation = portrait
 fullscreen = 0
+android.archs = arm64-v8a
 
 # (str) Android NDK version to use
 #android.ndk = 23.2.8568313
