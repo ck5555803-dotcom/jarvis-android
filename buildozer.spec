@@ -72,22 +72,22 @@ android.copy_assets = 1
 android.version_code = 1
 
 # (str) Android release keystore file
-#android.keystore = debug.keystore
+android.keystore = jarvis-release.jks
 
 # (str) Android release keystore alias
-#android.keystore.alias = debug
+android.keystore.alias = jarvis
 
 # (str) Android release keystore password
-#android.keystore.password =
+android.keystore.password = jarvis2026
 
 # (list) Gradle dependencies to include
 android.gradle_dependencies = androidx.appcompat:appcompat:1.4.0
 
-# (str) Python for Android (p4a) branch
-p4a.branch = develop
+# (str) Python for Android (p4a) branch - pin to stable for GitHub Actions
+p4a.branch = master
 
-# (str) Python for Android (p4a) commit
-#p4a.commit = HEAD
+# (str) Python for Android (p4a) commit - pinned to stable for GitHub Actions
+p4a.commit = HEAD
 
 # (str) Python for Android (p4a) source directory
 #p4a.source_dir =

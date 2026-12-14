@@ -21,8 +21,21 @@ class AutoUpdater:
 
     def __init__(self):
         self.current_version = "1.0.0"
-        self.github_repo = "user/jarvis-android"  # To be configured
-        self.github_api_url = "https://api.github.com/repos/user/jarvis-android/releases/latest"
+        # Read GitHub repo from info file
+        try:
+            with open("github_repo_url.txt", 'r', encoding='utf-8') as f:
+                content = f.read().strip()
+            # Parse "GitHub Repository URL: https://github.com/owner/repo.git" format
+            import re
+            match = re.search(r'https://github\.com/([^/]+)/([^/]+?)(?:\.git)?$', content)
+            if match:
+                self.github_repo = f"{match.group(1)}/{match.group(2)}"
+            else:
+                # Fallback to default from settings
+                self.github_repo = settings.get('github_repo', 'ck5555803-dotcom/jarvis-android')
+        except Exception:
+            self.github_repo = settings.get('github_repo', 'ck5555803-dotcom/jarvis-android')
+        self.github_api_url = f"https://api.github.com/repos/{self.github_repo}/releases/latest"
         self.update_available = False
         self.latest_version = None
         self.download_url = None

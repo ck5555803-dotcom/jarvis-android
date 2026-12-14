@@ -1,0 +1,75 @@
+name: Buildozer Android Build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+build-debug:
+    name: Build Debug APK
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install buildozer
+        run: |
+          pip install -U buildozer cython
+          sudo apt-get update
+          sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev
+          # Install Android SDK tools and build tools for API 33
+          yes | sdkmanager "platforms;android-33" "build-tools;33.0.2" 2>/dev/null
+          # Symlink Buildozer's SDK directory to system SDK so it uses the right build tools
+          ln -sfn $HOME/Android/Sdk $HOME/.buildozer/android/platform/android-sdk
+          export ANDROID_SDK_ROOT=$HOME/Android/Sdk
+      - name: Clean Buildozer cache
+        run: rm -rf .buildozer bin
+      - name: Build debug APK
+        run: buildozer android debug
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-apk
+          path: bin/*.apk
+
+build-release:
+    name: Build Release APK
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install buildozer
+        run: |
+          pip install -U buildozer cython
+          sudo apt-get update
+          sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev
+          # Install Android SDK tools and build tools for API 33
+          yes | sdkmanager "platforms;android-33" "build-tools;33.0.2" 2>/dev/null
+          # Symlink Buildozer's SDK directory to system SDK so it uses the right build tools
+          ln -sfn $HOME/Android/Sdk $HOME/.buildozer/android/platform/android-sdk
+          export ANDROID_SDK_ROOT=$HOME/Android/Sdk
+      - name: Clean Buildozer cache
+        run: rm -rf .buildozer bin
+      - name: Decode keystore
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+        run: echo "$KEYSTORE_BASE64" | base64 -d > jarvis-release.jks
+      - name: Build release APK
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: buildozer android release
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-apk
+          path: bin/*.apk

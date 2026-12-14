@@ -70,8 +70,8 @@ class DataLimitManager:
             print(f"Error resetting daily usage: {e}")
             return False
 
-    def track_usage(self, feature: str, amount_mb: float) -> bool:
-        """Track data usage for a specific feature"""
+    def track_usage(self, feature: str, amount_mb: float, service: str = "jarvis") -> bool:
+        """Track data usage for a specific feature and service"""
         try:
             today = self.get_current_date()
 
@@ -79,6 +79,7 @@ class DataLimitManager:
             if today not in self.usage_data['daily_usage']:
                 self.usage_data['daily_usage'][today] = {
                     "usage_mb": 0,
+                    "kajal_usage_mb": 0,
                     "features": {}
                 }
 
@@ -86,8 +87,12 @@ class DataLimitManager:
             if feature not in self.usage_data['daily_usage'][today]['features']:
                 self.usage_data['daily_usage'][today]['features'][feature] = 0
 
-            # Update usage
-            self.usage_data['daily_usage'][today]['usage_mb'] += amount_mb
+            # Update usage based on service
+            if service == "kajal":
+                self.usage_data['daily_usage'][today]['kajal_usage_mb'] += amount_mb
+            else:
+                self.usage_data['daily_usage'][today]['usage_mb'] += amount_mb
+
             self.usage_data['daily_usage'][today]['features'][feature] += amount_mb
 
             # Update total usage
