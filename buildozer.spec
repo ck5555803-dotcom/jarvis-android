@@ -107,6 +107,9 @@ p4a.commit = HEAD
 # (str) Python for Android (p4a) bootstrap
 p4a.bootstrap = sdl2
 
+# (str) Python for Android (p4a) build tools version
+p4a.build_tools_version = 33.0.2
+
 # (int) Port number to use
 #port = 8000
 
