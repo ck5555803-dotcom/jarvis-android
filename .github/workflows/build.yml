@@ -25,6 +25,9 @@ jobs:
           # Install required SDK components
           yes | $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --licenses
           $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager "platforms;android-33" "build-tools;33.0.2" "platform-tools"
+          # Create tools/bin symlink so buildozer finds sdkmanager (expects old structure)
+          mkdir -p $ANDROID_SDK_ROOT/tools/bin
+          ln -sfn $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager $ANDROID_SDK_ROOT/tools/bin/sdkmanager
           # Symlink for buildozer
           mkdir -p $HOME/.buildozer/android/platform
           ln -sfn $ANDROID_SDK_ROOT $HOME/.buildozer/android/platform/android-sdk
