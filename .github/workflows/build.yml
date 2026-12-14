@@ -8,10 +8,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Build APK via Docker
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install buildozer
         run: |
-          docker run --rm -v "$PWD":/home/user/hostcwd --entrypoint /bin/bash kivy/buildozer -c "cd /home/user/hostcwd && yes | buildozer android debug"
-      - name: Upload APK
+          pip install -U buildozer cython
+          sudo apt-get update
+          sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev
+          # Install Android SDK tools and build tools for API 33
+          yes | sdkmanager "platforms;android-33" "build-tools;33.0.2" 2>/dev/null
+          # Symlink Buildozer's SDK directory to system SDK so it uses the right build tools
+          ln -sfn $HOME/Android/Sdk $HOME/.buildozer/android/platform/android-sdk
+          export ANDROID_SDK_ROOT=$HOME/Android/Sdk
+      - name: Clean Buildozer cache
+        run: rm -rf .buildozer bin
+      - name: Build debug APK
+        run: buildozer android debug
+      - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
           name: jarvis-apk
