@@ -60,7 +60,7 @@ public class JarvisTTS implements TextToSpeech.OnInitListener {
         }
         try {
             engine.setSpeechRate(rate);
-            engine.setSpeechPitch(pitch);
+            engine.setPitch(pitch);
             if (lang != null && !lang.isEmpty() && !lang.equals("default")) {
                 String[] parts = lang.split("-");
                 if (parts.length >= 2) {

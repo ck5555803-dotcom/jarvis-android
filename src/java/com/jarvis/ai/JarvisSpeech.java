@@ -79,6 +79,10 @@ public class JarvisSpeech {
                 @Override
                 public void onPartialResults(Bundle partialResults) {
                 }
+
+                @Override
+                public void onEvent(int eventType, Bundle params) {
+                }
             });
 
             Intent intent = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
